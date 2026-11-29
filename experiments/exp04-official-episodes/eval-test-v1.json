@@ -1,0 +1,922 @@
+{
+ "schema": "exp04_eval_set_v1",
+ "id": "eval-test-v1",
+ "episodes_file": {
+  "path": "experiments/exp04-official-episodes/episodes-v1.json",
+  "sha256": "ae3ccdff46506f532d5f8ad5318fd6656df65a4c8191aa121b046f1149ced60b"
+ },
+ "flights_per_model": 100,
+ "episodes": [
+  {
+   "id": "x01-035",
+   "scenario": "town10hd-ep-x01-035",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x07-045",
+   "scenario": "town10hd-ep-x07-045",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x04-065",
+   "scenario": "town10hd-ep-x04-065",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "c3s3-035",
+   "scenario": "town10hd-ep-c3s3-035",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "b1b2-045",
+   "scenario": "town10hd-ep-b1b2-045",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "n2n3-085",
+   "scenario": "town10hd-ep-n2n3-085",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w1-075",
+   "scenario": "town10hd-ep-w1-075",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "n2n3-045",
+   "scenario": "town10hd-ep-n2n3-045",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x02x01-025",
+   "scenario": "town10hd-ep-x02x01-025",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w2w3-065",
+   "scenario": "town10hd-ep-w2w3-065",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "c3s3-085",
+   "scenario": "town10hd-ep-c3s3-085",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x07e2-075",
+   "scenario": "town10hd-ep-x07e2-075",
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "b2b3-025",
+   "scenario": "town10hd-ep-b2b3-025",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   }
+  },
+  {
+   "id": "n2n3-065",
+   "scenario": "town10hd-ep-n2n3-065",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x07-065",
+   "scenario": "town10hd-ep-x07-065",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x04x03-025",
+   "scenario": "town10hd-ep-x04x03-025",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x01c2-025",
+   "scenario": "town10hd-ep-x01c2-025",
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "yes"
+   }
+  },
+  {
+   "id": "x07e2-045",
+   "scenario": "town10hd-ep-x07e2-045",
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w2w3-035",
+   "scenario": "town10hd-ep-w2w3-035",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x07e2-085",
+   "scenario": "town10hd-ep-x07e2-085",
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x03-055",
+   "scenario": "town10hd-ep-x03-055",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x01c2-035",
+   "scenario": "town10hd-ep-x01c2-035",
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "yes"
+   }
+  },
+  {
+   "id": "b2-075",
+   "scenario": "town10hd-ep-b2-075",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w3-055",
+   "scenario": "town10hd-ep-w3-055",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "b2-055",
+   "scenario": "town10hd-ep-b2-055",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w3-045",
+   "scenario": "town10hd-ep-w3-045",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w1w2-075",
+   "scenario": "town10hd-ep-w1w2-075",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w1w2-065",
+   "scenario": "town10hd-ep-w1w2-065",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "c3-065",
+   "scenario": "town10hd-ep-c3-065",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w2-065",
+   "scenario": "town10hd-ep-w2-065",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x07-085",
+   "scenario": "town10hd-ep-x07-085",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w1w2-045",
+   "scenario": "town10hd-ep-w1w2-045",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "e1c2-045",
+   "scenario": "town10hd-ep-e1c2-045",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   }
+  },
+  {
+   "id": "w1-065",
+   "scenario": "town10hd-ep-w1-065",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w1w2-035",
+   "scenario": "town10hd-ep-w1w2-035",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x07e2-025",
+   "scenario": "town10hd-ep-x07e2-025",
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "c2-075",
+   "scenario": "town10hd-ep-c2-075",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x04x03-035",
+   "scenario": "town10hd-ep-x04x03-035",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "b3-095",
+   "scenario": "town10hd-ep-b3-095",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "b2b3-045",
+   "scenario": "town10hd-ep-b2b3-045",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   }
+  },
+  {
+   "id": "x04x03-065",
+   "scenario": "town10hd-ep-x04x03-065",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "n2n3-105",
+   "scenario": "town10hd-ep-n2n3-105",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w1w2-025",
+   "scenario": "town10hd-ep-w1w2-025",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x08x07-035",
+   "scenario": "town10hd-ep-x08x07-035",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   }
+  },
+  {
+   "id": "x03-035",
+   "scenario": "town10hd-ep-x03-035",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "e1-045",
+   "scenario": "town10hd-ep-e1-045",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "b3-035",
+   "scenario": "town10hd-ep-b3-035",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "e1e2-045",
+   "scenario": "town10hd-ep-e1e2-045",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "s1s2-065",
+   "scenario": "town10hd-ep-s1s2-065",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   }
+  },
+  {
+   "id": "w1-045",
+   "scenario": "town10hd-ep-w1-045",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "n2n3-115",
+   "scenario": "town10hd-ep-n2n3-115",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "e3-045",
+   "scenario": "town10hd-ep-e3-045",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "c2c3-025",
+   "scenario": "town10hd-ep-c2c3-025",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "b1b2-025",
+   "scenario": "town10hd-ep-b1b2-025",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x07e2-065",
+   "scenario": "town10hd-ep-x07e2-065",
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "s2s3-085",
+   "scenario": "town10hd-ep-s2s3-085",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x04-035",
+   "scenario": "town10hd-ep-x04-035",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w1-055",
+   "scenario": "town10hd-ep-w1-055",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "s2s3-065",
+   "scenario": "town10hd-ep-s2s3-065",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "b2-065",
+   "scenario": "town10hd-ep-b2-065",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "c2-085",
+   "scenario": "town10hd-ep-c2-085",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x08x07-065",
+   "scenario": "town10hd-ep-x08x07-065",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   }
+  },
+  {
+   "id": "b3-105",
+   "scenario": "town10hd-ep-b3-105",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x03-065",
+   "scenario": "town10hd-ep-x03-065",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "e1e2-025",
+   "scenario": "town10hd-ep-e1e2-025",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w2-045",
+   "scenario": "town10hd-ep-w2-045",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "s2-065",
+   "scenario": "town10hd-ep-s2-065",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "n2n3-095",
+   "scenario": "town10hd-ep-n2n3-095",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x08-035",
+   "scenario": "town10hd-ep-x08-035",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "n3-035",
+   "scenario": "town10hd-ep-n3-035",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x07-055",
+   "scenario": "town10hd-ep-x07-055",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "n2n3-025",
+   "scenario": "town10hd-ep-n2n3-025",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "c3-085",
+   "scenario": "town10hd-ep-c3-085",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "c3s3-065",
+   "scenario": "town10hd-ep-c3s3-065",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "e1e2-085",
+   "scenario": "town10hd-ep-e1e2-085",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x03-045",
+   "scenario": "town10hd-ep-x03-045",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "b2-045",
+   "scenario": "town10hd-ep-b2-045",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "e1-065",
+   "scenario": "town10hd-ep-e1-065",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "e1e2-065",
+   "scenario": "town10hd-ep-e1e2-065",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x08-065",
+   "scenario": "town10hd-ep-x08-065",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "c3s3-025",
+   "scenario": "town10hd-ep-c3s3-025",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "e2e3-025",
+   "scenario": "town10hd-ep-e2e3-025",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "n2n3-125",
+   "scenario": "town10hd-ep-n2n3-125",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w2w3-045",
+   "scenario": "town10hd-ep-w2w3-045",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w2w3-025",
+   "scenario": "town10hd-ep-w2w3-025",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "e1c2-025",
+   "scenario": "town10hd-ep-e1c2-025",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   }
+  },
+  {
+   "id": "b2-085",
+   "scenario": "town10hd-ep-b2-085",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "e3-055",
+   "scenario": "town10hd-ep-e3-055",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w3-035",
+   "scenario": "town10hd-ep-w3-035",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "s2s3-025",
+   "scenario": "town10hd-ep-s2s3-025",
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "b1b2-055",
+   "scenario": "town10hd-ep-b1b2-055",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "b2-095",
+   "scenario": "town10hd-ep-b2-095",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "b2b3-055",
+   "scenario": "town10hd-ep-b2b3-055",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   }
+  },
+  {
+   "id": "c2c3-075",
+   "scenario": "town10hd-ep-c2c3-075",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "w1w2-055",
+   "scenario": "town10hd-ep-w1w2-055",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "s2-085",
+   "scenario": "town10hd-ep-s2-085",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "x07e2-055",
+   "scenario": "town10hd-ep-x07e2-055",
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "b3-045",
+   "scenario": "town10hd-ep-b3-045",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "e3-065",
+   "scenario": "town10hd-ep-e3-065",
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   }
+  },
+  {
+   "id": "e1c2-065",
+   "scenario": "town10hd-ep-e1c2-065",
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   }
+  }
+ ],
+ "groups": {
+  "legs": "one leg or two joined legs",
+  "turn": "none, slight (15-50 deg) or corner",
+  "novel": "yes: a pair of legs that no training episode flies together"
+ },
+ "success": "official_episode_v1: the flight ends (model STOP or 100 actions) with the drone within 20 m (horizontal) of the goal, no collision",
+ "rules": [
+  "Every arm flies every episode once, in this order, at one commit.",
+  "No test episode is flown before evaluation, teacher flights included.",
+  "Every started flight counts; a flight without metrics is a failure."
+ ]
+}

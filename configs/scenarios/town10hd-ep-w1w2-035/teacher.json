@@ -1,0 +1,10 @@
+{
+ "schema": "waypoint_route_teacher_v1",
+ "reach_radius_m": 10,
+ "stop_radius_m": 12,
+ "corridor_m": 25,
+ "roof_clearance_m": 5,
+ "roof_margin_m": 8,
+ "roofs": "configs/maps/Town10HD/roofs.json",
+ "scope": "Collection and labelling only. Never model input, never an online trigger in a model flight."
+}

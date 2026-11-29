@@ -1,0 +1,76 @@
+{
+ "schema": "scenario_task_v1",
+ "scenario_id": "town10hd-ep-c3-065",
+ "name_zh": "官方式短题 c3-065",
+ "map": "Town10HD",
+ "instruction": "Move forward along the street to the covered pedestrian bridge.",
+ "airsim_vehicle_spawn": {
+  "X": 259.8765866088867,
+  "Y": -74.07912322998047,
+  "Z": 26.886050317764283,
+  "Yaw": 164.638,
+  "Pitch": 0.0,
+  "Roll": 0.0
+ },
+ "origin_carla_m": [
+  -172.19658660888672,
+  183.85912322998047,
+  27.638050317764282
+ ],
+ "start_carla_m": [
+  87.68,
+  109.78,
+  0.752
+ ],
+ "initial_yaw_deg": 164.638,
+ "setup_height_m": 45.0,
+ "altitude_floor_m": 41.5,
+ "altitude_ceiling_m": 54.5,
+ "budget": {
+  "max_actions": 100,
+  "max_decisions": 101,
+  "max_commanded_distance_m": 900.0,
+  "navigation_timeout_s": 1800.0
+ },
+ "evaluation_protocol": "official_episode_v1",
+ "route": {
+  "waypoints_carla_xy_m": [
+   [
+    25,
+    127
+   ]
+  ],
+  "goal_radius_m": 20.0,
+  "waypoint_radius_m": 25.0
+ },
+ "finish": "hover",
+ "setup_climb_speed_m_s": 1.0,
+ "start_jitter_range": {
+  "along_m": 2.0,
+  "across_m": 1.5,
+  "yaw_deg": 15.0
+ },
+ "reference_path": {
+  "carla_m": [
+   [
+    87.68,
+    109.78,
+    45.0
+   ],
+   [
+    25,
+    127,
+    45.0
+   ]
+  ],
+  "length_m": 65,
+  "source": "episode polyline, experiments/exp04-official-episodes/episodes-v1.json"
+ },
+ "provenance": {
+  "episode": "c3-065",
+  "legs": [
+   "c3"
+  ],
+  "legs_table": "configs/maps/Town10HD/landmarks.json"
+ }
+}

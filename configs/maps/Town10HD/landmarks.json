@@ -1,0 +1,330 @@
+{
+ "schema": "landmark_legs_v1",
+ "map": "Town10HD",
+ "origin_carla_m": [
+  -172.19658660888672,
+  183.85912322998047,
+  27.638050317764282
+ ],
+ "note": "Anchors are CARLA world x/y in metres; a leg flies from one anchor straight to another. A leg's phrase is the words an instruction uses for it; a phrase-less anchor is no landmark. ends: false marks a leg whose end names no place to stop, so it is only ever a first leg.",
+ "anchors": {
+  "east-start": {
+   "xy": [
+    10,
+    14
+   ]
+  },
+  "columns": {
+   "xy": [
+    98,
+    13
+   ],
+   "phrase": "the white classical building with columns"
+  },
+  "round": {
+   "xy": [
+    92,
+    -28
+   ],
+   "phrase": "the round building"
+  },
+  "fountain": {
+   "xy": [
+    150,
+    -62
+   ],
+   "phrase": "the green park with a fountain"
+  },
+  "west-start": {
+   "xy": [
+    40,
+    66
+   ]
+  },
+  "yellow-w": {
+   "xy": [
+    -42,
+    70
+   ],
+   "phrase": "the yellow building near the beach"
+  },
+  "towers": {
+   "xy": [
+    -42,
+    -8
+   ],
+   "phrase": "the grey building with four towers"
+  },
+  "lattice": {
+   "xy": [
+    -78,
+    -70
+   ],
+   "phrase": "the tall building with a white diamond lattice facade"
+  },
+  "south-start": {
+   "xy": [
+    104,
+    30
+   ]
+  },
+  "billboard": {
+   "xy": [
+    113,
+    100
+   ],
+   "phrase": "the building with a red billboard on its roof"
+  },
+  "bridge": {
+   "xy": [
+    25,
+    127
+   ],
+   "phrase": "the covered pedestrian bridge"
+  },
+  "yellow-s": {
+   "xy": [
+    -50,
+    90
+   ],
+   "phrase": "the yellow building near the beach"
+  },
+  "north-start": {
+   "xy": [
+    101,
+    15
+   ]
+  },
+  "north-corner": {
+   "xy": [
+    101,
+    -58
+   ]
+  },
+  "skyscrapers-end": {
+   "xy": [
+    -45,
+    -58
+   ]
+  },
+  "lattice-n": {
+   "xy": [
+    -80,
+    -72
+   ],
+   "phrase": "the tall building with a white diamond lattice facade"
+  },
+  "billboard-c": {
+   "xy": [
+    116,
+    102
+   ],
+   "phrase": "the building with a red billboard on its roof"
+  },
+  "beach-start": {
+   "xy": [
+    -45,
+    127
+   ]
+  },
+  "sea": {
+   "xy": [
+    -108,
+    125
+   ]
+  },
+  "beach-road": {
+   "xy": [
+    -110,
+    12
+   ]
+  },
+  "tank": {
+   "xy": [
+    -5,
+    24
+   ],
+   "phrase": "the brick building with a water tank on its roof"
+  }
+ },
+ "legs": [
+  {
+   "id": "e1",
+   "from": "east-start",
+   "to": "columns",
+   "phrase": "along the street to the white classical building with columns",
+   "source": "town10hd-route-east leg 1 (also town10hd-route-contrast leg 1)"
+  },
+  {
+   "id": "e2",
+   "from": "columns",
+   "to": "round",
+   "phrase": "to the round building",
+   "source": "town10hd-route-east leg 2"
+  },
+  {
+   "id": "e3",
+   "from": "round",
+   "to": "fountain",
+   "phrase": "to the green park with a fountain",
+   "source": "town10hd-route-east leg 3"
+  },
+  {
+   "id": "w1",
+   "from": "west-start",
+   "to": "yellow-w",
+   "phrase": "toward the yellow building near the beach",
+   "source": "town10hd-route-west leg 1"
+  },
+  {
+   "id": "w2",
+   "from": "yellow-w",
+   "to": "towers",
+   "phrase": "to the grey building with four towers",
+   "source": "town10hd-route-west leg 2"
+  },
+  {
+   "id": "w3",
+   "from": "towers",
+   "to": "lattice",
+   "phrase": "to the tall building with a white diamond lattice facade",
+   "source": "town10hd-route-west leg 3"
+  },
+  {
+   "id": "s1",
+   "from": "south-start",
+   "to": "billboard",
+   "phrase": "to the building with a red billboard on its roof",
+   "source": "town10hd-route-south leg 1"
+  },
+  {
+   "id": "s2",
+   "from": "billboard",
+   "to": "bridge",
+   "phrase": "along the street to the covered pedestrian bridge",
+   "source": "town10hd-route-south leg 2"
+  },
+  {
+   "id": "s3",
+   "from": "bridge",
+   "to": "yellow-s",
+   "phrase": "to the yellow building near the beach",
+   "source": "town10hd-route-south leg 3"
+  },
+  {
+   "id": "n1",
+   "from": "north-start",
+   "to": "north-corner",
+   "phrase": "past the round building",
+   "ends": false,
+   "source": "town10hd-route-north leg 1"
+  },
+  {
+   "id": "n2",
+   "from": "north-corner",
+   "to": "skyscrapers-end",
+   "phrase": "along the street below the skyscrapers",
+   "ends": false,
+   "source": "town10hd-route-north leg 2"
+  },
+  {
+   "id": "n3",
+   "from": "skyscrapers-end",
+   "to": "lattice-n",
+   "phrase": "to the tall building with a white diamond lattice facade",
+   "source": "town10hd-route-north leg 3"
+  },
+  {
+   "id": "c2",
+   "from": "columns",
+   "to": "billboard-c",
+   "phrase": "to the building with a red billboard on its roof",
+   "source": "town10hd-route-contrast leg 2"
+  },
+  {
+   "id": "c3",
+   "from": "billboard-c",
+   "to": "bridge",
+   "phrase": "along the street to the covered pedestrian bridge",
+   "source": "town10hd-route-contrast leg 3"
+  },
+  {
+   "id": "b1",
+   "from": "beach-start",
+   "to": "sea",
+   "phrase": "toward the sea",
+   "ends": false,
+   "source": "town10hd-route-beach leg 1"
+  },
+  {
+   "id": "b2",
+   "from": "sea",
+   "to": "beach-road",
+   "phrase": "along the beach road past the yellow building to the grey building with four towers",
+   "source": "town10hd-route-beach leg 2"
+  },
+  {
+   "id": "b3",
+   "from": "beach-road",
+   "to": "tank",
+   "phrase": "along the tree-lined street to the brick building with a water tank on its roof",
+   "source": "town10hd-route-beach leg 3"
+  },
+  {
+   "id": "x01",
+   "from": "round",
+   "to": "columns",
+   "phrase": "to the white classical building with columns",
+   "source": "exp04 survey"
+  },
+  {
+   "id": "x02",
+   "from": "fountain",
+   "to": "round",
+   "phrase": "to the round building",
+   "source": "exp04 survey"
+  },
+  {
+   "id": "x03",
+   "from": "towers",
+   "to": "yellow-w",
+   "phrase": "to the yellow building near the beach",
+   "source": "exp04 survey"
+  },
+  {
+   "id": "x04",
+   "from": "lattice",
+   "to": "towers",
+   "phrase": "to the grey building with four towers",
+   "source": "exp04 survey"
+  },
+  {
+   "id": "x05",
+   "from": "bridge",
+   "to": "billboard",
+   "phrase": "to the building with a red billboard on its roof",
+   "source": "exp04 survey"
+  },
+  {
+   "id": "x06",
+   "from": "yellow-s",
+   "to": "bridge",
+   "phrase": "to the covered pedestrian bridge",
+   "source": "exp04 survey"
+  },
+  {
+   "id": "x07",
+   "from": "billboard-c",
+   "to": "columns",
+   "phrase": "to the white classical building with columns",
+   "source": "exp04 survey"
+  },
+  {
+   "id": "x08",
+   "from": "bridge",
+   "to": "billboard-c",
+   "phrase": "to the building with a red billboard on its roof",
+   "source": "exp04 survey"
+  }
+ ]
+}

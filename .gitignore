@@ -1,0 +1,49 @@
+# Local environments, deployments, raw evidence and build trees
+/.venv*/
+/venv/
+/env/
+/models/
+/artifacts/
+/outputs/
+/work/
+/archive/
+
+# Generated Python/native files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+*.o
+*.so
+*.a
+*.gcda
+*.gcno
+
+# Large models, simulation resources, datasets and recordings
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bag
+*.db3
+*.mp4
+*.mkv
+*.webm
+*.avi
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Local credentials/settings and editor noise
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.swp
+*.swo
+.DS_Store
+

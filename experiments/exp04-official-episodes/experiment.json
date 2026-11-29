@@ -1,0 +1,19 @@
+{
+ "schema": "experiment_definition_v1",
+ "experiment_id": "exp04-official-episodes",
+ "name_zh": "Town10HD 官方式短题",
+ "registered_date": "2026-11-25",
+ "purpose": "The thesis comparison: OpenFly's own evaluation (episode kind, success rule, 100-action limit, SR/OSR/NE/SPL) on Town10HD, flown physically. The public weights flown the official way (stop, then infer) are the baseline; continuous execution and then the Exp04 LoRA are the improvements, each on the same 100 frozen test episodes at one commit.",
+ "episodes": "experiments/exp04-official-episodes/episodes-v1.json: one leg or two joined legs between Town10HD landmarks (configs/maps/Town10HD/landmarks.json), 30-170 m, built by scripts/episodes.py; each is a scenario folder configs/scenarios/town10hd-ep-<id>. Training starts lie a multiple of 10 m before the first leg's end, test starts 5 m off that grid; about one pair of legs in four is flown only by test episodes (novel). Every start was surveyed in the simulator: nothing over 1 m above the ground within 3 m along and 2.5 m across it (the start jitter and a metre; the set-up climb is vertical). The test set is experiments/exp04-official-episodes/eval-test-v1.json: 100 episodes, 44 of one leg and 56 of two (11 novel); 88 training and 12 validation episodes.",
+ "success": "official_episode_v1: the flight ends (model STOP or 100 actions) with the drone within 20 m (horizontal) of the goal and no collision. Reported beside it: OSR (within 20 m at any time), navigation error, SPL against the planned polyline, collisions, explicit STOP, time per action.",
+ "arms": {
+  "base-stop-go": "public weights, stop_then_infer_v1 (a frame at rest after every action): the official use, the baseline",
+  "base-continuous": "public weights, forward_lead_preview_v1 (frames in motion, instruction verbatim): improvement one, continuous execution",
+  "lora-continuous": "Exp04 LoRA train-v1/epoch-3 trained only on training episodes, action_start_v1: improvement two"
+ },
+ "execution": "The direct execution layer, by camera alone: 1.0 m/s cruise, 7 deg/s turns; official actions 3/6/9 m forward, 30 deg turns, 3 m climb/descent; the flight climbs to the episode's height (45, 48 or 52 m) at 1 m/s and ends in hover.",
+ "decoding": "Actions decode as OpenFly train/eval.py does (round, match the action dictionary, anything else is STOP). The public weights are unnormalised with vlnv1, as eval.py does; the LoRA with vlnv11, the statistics it was trained under (every action it is taught encodes to the same tokens under both).",
+ "comparison_with_official": "Same episode kind (OpenFly test episodes: median 12 actions, 75 m, at most one turn for most), same success rule, limit and metrics (third_party/openfly_reference train/eval.py). Different: physical flight instead of teleporting the camera, so a collision ends a flight and counts as a failure; one map (Town10HD, not an OpenFly scene, so the public weights' figures are unseen-scene figures); the LoRA's test episodes are new episodes in its training scene, like OpenFly's test-seen. OpenFly-Agent's own figures (arXiv 2502.18041v6, Table 1: 33.2% test-seen, 10.7% test-unseen) are not comparable one to one.",
+ "limits": "One map and about a dozen landmarks, so test episodes share legs with training ones (only the novel pairs do not); vehicle state from the simulator, not visual odometry; no obstacle sensing beyond flying 5 m over the roofs.",
+ "change_rule": "The test set is frozen before any arm flies; each arm freezes a commit, the scenario folders and its adapter; a changed model, input, action or scoring protocol starts a new registered version."
+}

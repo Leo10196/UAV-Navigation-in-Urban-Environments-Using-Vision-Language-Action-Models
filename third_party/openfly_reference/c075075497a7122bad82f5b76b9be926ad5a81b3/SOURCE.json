@@ -1,0 +1,102 @@
+{
+  "commit": "c075075497a7122bad82f5b76b9be926ad5a81b3",
+  "scope": "selected unmodified reference files; not a full checkout",
+  "files": [
+    {
+      "path": "train/eval.py",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/train/eval.py",
+      "sha256": "cff2101c22d54b167b9e6101023827c1bcc08a904ee062f4cbd5d73bcc7e05eb",
+      "bytes": 24731
+    },
+    {
+      "path": "train/model/action_tokenizer.py",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/train/model/action_tokenizer.py",
+      "sha256": "fdc98fcbf5b0926ef2181db71946d23ffbfa052cf8443dc933d52c42a191352c",
+      "bytes": 3758
+    },
+    {
+      "path": "scripts/sim/airsim_bridge.py",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/scripts/sim/airsim_bridge.py",
+      "sha256": "c1bee010ab1278068d3bb041452091efe67e5c9e43fe0afe570f6008f68aad72",
+      "bytes": 5975
+    },
+    {
+      "path": "envs/airsim/AirSim/settings.json",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/envs/airsim/AirSim/settings.json",
+      "sha256": "b4a0afb9c31a2c2344041c6acd6155c3a04e34142eb4b5deffe736f674e1ef0f",
+      "bytes": 3329
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/LICENSE",
+      "sha256": "a1603d026405d0c09a869a2a519f3802642cdbcb48a62b13b87ad0230f8a6109",
+      "bytes": 1100
+    },
+    {
+      "path": "scripts/sim/common.py",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/scripts/sim/common.py",
+      "sha256": "acaa6001058a18527e916d5e2d51d666d1c6aaab6ecbc5a41c184a35ec6f0f6c",
+      "bytes": 5259
+    },
+    {
+      "path": "train/common.py",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/train/common.py",
+      "sha256": "acaa6001058a18527e916d5e2d51d666d1c6aaab6ecbc5a41c184a35ec6f0f6c",
+      "bytes": 5259
+    },
+    {
+      "path": "train/dataset_builder/vln/vln_dataset_builder.py",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/train/dataset_builder/vln/vln_dataset_builder.py",
+      "sha256": "b4f4910c2d49d2b31dc1e39605076e586befbd593a3bc8fb16bcb9334e939ff0",
+      "bytes": 8812
+    },
+    {
+      "path": "train/datasets/dataset.py",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/train/datasets/dataset.py",
+      "sha256": "9ca1c7bd8304ad20ae32b6588221fa7dca3d67bed85fb29fa1e0185666e5bbf9",
+      "bytes": 37728
+    },
+    {
+      "path": "train/extern/hf/configuration_prismatic.py",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/train/extern/hf/configuration_prismatic.py",
+      "sha256": "eb86425fba89bf9ecec1f1698dc8e86d8909f00daa9b0c2d6b693d40c414f15e",
+      "bytes": 6006
+    },
+    {
+      "path": "train/extern/hf/modeling_prismatic.py",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/train/extern/hf/modeling_prismatic.py",
+      "sha256": "a05eaff6ab094de805e888393c9c42cadd81c7066cd2c43cf306fcf3db0f6177",
+      "bytes": 27484
+    },
+    {
+      "path": "train/extern/hf/processing_prismatic.py",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/train/extern/hf/processing_prismatic.py",
+      "sha256": "d2b8a4dc51972c79328b652460283fff46dff4d03ca01fe419a29f49c517e9a9",
+      "bytes": 12479
+    },
+    {
+      "path": "train/model/base_prompter.py",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/train/model/base_prompter.py",
+      "sha256": "48b0ed4299af5aa923a2a6420477ac86c7313ad4d1ac9c26eaa5cd0e4161090c",
+      "bytes": 2722
+    },
+    {
+      "path": "train/model/prismatic.py",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/train/model/prismatic.py",
+      "sha256": "85986baf19448ab08860c8f4d03e8c75e1d0966cd14de08b32c87a302fedeca5",
+      "bytes": 31036
+    },
+    {
+      "path": "train/model/prompt_llama2.py",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/train/model/prompt_llama2.py",
+      "sha256": "860e82e76f09b0d5a6733be3ef7505a9619acb2e3e7b88024f0887ca3fdbdc46",
+      "bytes": 3294
+    },
+    {
+      "path": "train/model/vision_backbone.py",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/train/model/vision_backbone.py",
+      "sha256": "9050e348d6a6fa2b7e2f4bc9048f7d8a3a706a550978ecc28d9bb4342f8896d8",
+      "bytes": 9257
+    }
+  ]
+}

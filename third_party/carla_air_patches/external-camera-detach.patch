@@ -1,0 +1,16 @@
+--- a/Unreal/CarlaUE4/Plugins/AirSim/Source/CameraDirector.cpp
++++ b/Unreal/CarlaUE4/Plugins/AirSim/Source/CameraDirector.cpp
+@@ -128,9 +128,10 @@
+         //ExternalCamera->bUsePawnControlRotation = false;
+     }
+     else { //detach
+-        if (last_parent_ && ExternalCamera->GetRootComponent()->GetAttachParent() == SpringArm) {
+-            ExternalCamera->DetachFromActor(FDetachmentTransformRules::KeepRelativeTransform);
+-            ExternalCamera->AttachToComponent(last_parent_, FAttachmentTransformRules::KeepRelativeTransform);
++        if (ExternalCamera->GetRootComponent()->GetAttachParent() == SpringArm) {
++            ExternalCamera->DetachFromActor(FDetachmentTransformRules::KeepWorldTransform);
++            if (last_parent_)
++                ExternalCamera->AttachToComponent(last_parent_, FAttachmentTransformRules::KeepWorldTransform);
+         }
+     }
+ }

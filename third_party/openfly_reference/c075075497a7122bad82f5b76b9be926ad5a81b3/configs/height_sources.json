@@ -1,0 +1,21 @@
+{
+  "revision": "c075075497a7122bad82f5b76b9be926ad5a81b3",
+  "files": [
+    {
+      "file": "env_airsim_16.yaml",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/configs/env_airsim_16.yaml",
+      "sha256": "cb85865814d06dadd41cbb9a7b0b3ff156949ba083dc3188ba0515d005ecd475"
+    },
+    {
+      "file": "env_airsim_18.yaml",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/configs/env_airsim_18.yaml",
+      "sha256": "ad8bc6917927809056ce95ed7f9d9015d0c247f930cc6850bf74d11b89437067"
+    },
+    {
+      "file": "env_ue_smallcity.yaml",
+      "url": "https://raw.githubusercontent.com/SHAILAB-IPEC/OpenFly-Platform/c075075497a7122bad82f5b76b9be926ad5a81b3/configs/env_ue_smallcity.yaml",
+      "sha256": "d05e730f767720f12e627f5c4b506c13fe07b84dbfba6976c3ec62ed89b5bb41"
+    }
+  ],
+  "scope": "Configuration examples, not proof of checkpoint training height distribution"
+}

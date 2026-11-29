@@ -1,0 +1,76 @@
+{
+ "schema": "scenario_task_v1",
+ "scenario_id": "town10hd-ep-s1-070",
+ "name_zh": "官方式短题 s1-070",
+ "map": "Town10HD",
+ "instruction": "Move forward to the building with a red billboard on its roof.",
+ "airsim_vehicle_spawn": {
+  "X": 276.2665866088867,
+  "Y": -153.28912322998048,
+  "Z": 27.03805031776428,
+  "Yaw": 82.674,
+  "Pitch": 0.0,
+  "Roll": 0.0
+ },
+ "origin_carla_m": [
+  -172.19658660888672,
+  183.85912322998047,
+  27.638050317764282
+ ],
+ "start_carla_m": [
+  104.07,
+  30.57,
+  0.6
+ ],
+ "initial_yaw_deg": 82.674,
+ "setup_height_m": 45.0,
+ "altitude_floor_m": 41.5,
+ "altitude_ceiling_m": 54.5,
+ "budget": {
+  "max_actions": 100,
+  "max_decisions": 101,
+  "max_commanded_distance_m": 900.0,
+  "navigation_timeout_s": 1800.0
+ },
+ "evaluation_protocol": "official_episode_v1",
+ "route": {
+  "waypoints_carla_xy_m": [
+   [
+    113,
+    100
+   ]
+  ],
+  "goal_radius_m": 20.0,
+  "waypoint_radius_m": 25.0
+ },
+ "finish": "hover",
+ "setup_climb_speed_m_s": 1.0,
+ "start_jitter_range": {
+  "along_m": 2.0,
+  "across_m": 1.5,
+  "yaw_deg": 15.0
+ },
+ "reference_path": {
+  "carla_m": [
+   [
+    104.07,
+    30.57,
+    45.0
+   ],
+   [
+    113,
+    100,
+    45.0
+   ]
+  ],
+  "length_m": 70,
+  "source": "episode polyline, experiments/exp04-official-episodes/episodes-v1.json"
+ },
+ "provenance": {
+  "episode": "s1-070",
+  "legs": [
+   "s1"
+  ],
+  "legs_table": "configs/maps/Town10HD/landmarks.json"
+ }
+}

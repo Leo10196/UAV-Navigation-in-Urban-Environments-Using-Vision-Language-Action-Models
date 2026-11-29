@@ -1,0 +1,22 @@
+--- a/Unreal/CarlaUE4/Plugins/AirSim/Source/Vehicles/Multirotor/MultirotorPawnSimApi.cpp
++++ b/Unreal/CarlaUE4/Plugins/AirSim/Source/Vehicles/Multirotor/MultirotorPawnSimApi.cpp
+@@ -130,12 +130,17 @@
+             FCollisionQueryParams GroundParams(SCENE_QUERY_STAT(GroundClamp), true, pawn);
+             if (pawn->GetWorld()->LineTraceSingleByChannel(
+                     GroundHit,
+-                    DronePos + FVector(0, 0, 10000.0f),
++                    DronePos + FVector(0, 0, MIN_GROUND_CLEARANCE),
+                     DronePos - FVector(0, 0, 500.0f),
+                     ECC_WorldStatic, GroundParams))
+             {
+                 float GroundZ = GroundHit.ImpactPoint.Z;
+-                if (DronePos.Z < GroundZ + MIN_GROUND_CLEARANCE)
++                // Contact-only correction: never treat roofs/canopies above the
++                // vehicle as terrain, and never teleport upward by more than
++                // MIN_GROUND_CLEARANCE. Deep penetration requires explicit recovery.
++                const float Correction = GroundZ + MIN_GROUND_CLEARANCE - DronePos.Z;
++                if (!GroundHit.bStartPenetrating && GroundHit.ImpactNormal.Z > 0.5f &&
++                    Correction > 0.0f && Correction <= MIN_GROUND_CLEARANCE)
+                 {
+                     DronePos.Z = GroundZ + MIN_GROUND_CLEARANCE;
+                     pawn->SetActorLocation(DronePos, false, nullptr, ETeleportType::TeleportPhysics);

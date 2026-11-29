@@ -1,0 +1,694 @@
+{
+ "schema": "exp04_results_v1",
+ "experiment_id": "exp04-official-episodes",
+ "version": "1.0.0",
+ "what": "The thesis comparison on OpenFly-style short episodes in Town10HD, flown physically: the public OpenFly weights used the official way (stop, then infer) as the baseline; continuous execution with the same weights; continuous execution with the Exp04 LoRA. 100 frozen test episodes, each arm flown three times from the same starts, success = ending within 20 m of the goal without a collision (STOP not required), at most 100 actions.",
+ "definition": "experiments/exp04-official-episodes/experiment.json",
+ "episodes": {
+  "path": "experiments/exp04-official-episodes/episodes-v1.json",
+  "counts": {
+   "candidates": 437,
+   "refused_starts": 206,
+   "kept": 231,
+   "train": 88,
+   "validation": 12,
+   "test": 100,
+   "test_one_leg": 44
+  },
+  "novel_pairs": [
+   "b2+b3",
+   "e1+c2",
+   "s1+s2",
+   "x01+c2",
+   "x08+x07"
+  ]
+ },
+ "eval_set": {
+  "path": "experiments/exp04-official-episodes/eval-test-v1.json",
+  "sha256": "836710558c5dee02fe001828c05d02b1e2ea3e25ad4f0ece5ed1db57d59a6e25"
+ },
+ "decoding": "Public weights unnormalised with vlnv1 (OpenFly eval.py), the LoRA with vlnv11 (its training key); unmatched vectors decode to STOP as in eval.py.",
+ "official_reference": "OpenFly paper, arXiv 2502.18041v6, Table 1, OpenFly-Agent: SR 33.2% test-seen, 10.7% test-unseen (20 m radius, teleported camera). Same episode kind, rule, limit and metrics here; different scene and physical flight, so not comparable one to one.",
+ "data": {
+  "round_1": {
+   "rows": 1375,
+   "train": 1209,
+   "validation": 166,
+   "dagger_rows": 0,
+   "by_action": {
+    "0": 89,
+    "2": 117,
+    "3": 120,
+    "9": 883
+   },
+   "by_transition": {
+    "continue": 639,
+    "turn_to_forward": 182,
+    "forward_to_turn": 113,
+    "from_rest": 89,
+    "stop": 89,
+    "turn_reversal": 72,
+    "forward_length": 25
+   },
+   "flights": {
+    "teacher": 101
+   },
+   "episodes_file_sha256": "ae3ccdff46506f532d5f8ad5318fd6656df65a4c8191aa121b046f1149ced60b"
+  },
+  "round_2": {
+   "rows": 3211,
+   "train": 3045,
+   "validation": 166,
+   "dagger_rows": 1836,
+   "by_action": {
+    "0": 175,
+    "2": 677,
+    "3": 656,
+    "9": 1537
+   },
+   "by_transition": {
+    "continue": 1419,
+    "forward_to_turn": 879,
+    "turn_to_forward": 264,
+    "from_rest": 177,
+    "stop": 175,
+    "turn_reversal": 106,
+    "forward_length": 25
+   },
+   "flights": {
+    "teacher": 101,
+    "dagger": 88
+   },
+   "episodes_file_sha256": "ae3ccdff46506f532d5f8ad5318fd6656df65a4c8191aa121b046f1149ced60b"
+  }
+ },
+ "training": {
+  "train-r1": {
+   "epochs": 2,
+   "offline_validation": {
+    "epoch-1": {
+     "step": 1978,
+     "rows": 166,
+     "accuracy": 0.705,
+     "false_stop_rate": 0.019,
+     "recall": {
+      "0": "1/12",
+      "2": "0/12",
+      "3": "0/23",
+      "9": "116/119"
+     },
+     "forward_to_turn": "0/19"
+    },
+    "epoch-2": {
+     "step": 3956,
+     "rows": 166,
+     "accuracy": 0.711,
+     "false_stop_rate": 0.026,
+     "recall": {
+      "0": "3/12",
+      "2": "0/12",
+      "3": "2/23",
+      "9": "113/119"
+     },
+     "forward_to_turn": "0/19"
+    }
+   }
+  },
+  "train-v1": {
+   "epochs": 3,
+   "offline_validation": {
+    "epoch-1": {
+     "step": 5002,
+     "rows": 166,
+     "accuracy": 0.56,
+     "false_stop_rate": 0.006,
+     "recall": {
+      "0": "2/12",
+      "2": "0/12",
+      "3": "14/23",
+      "9": "77/119"
+     },
+     "forward_to_turn": "10/19"
+    },
+    "epoch-2": {
+     "step": 10004,
+     "rows": 166,
+     "accuracy": 0.59,
+     "false_stop_rate": 0.026,
+     "recall": {
+      "0": "5/12",
+      "2": "0/12",
+      "3": "12/23",
+      "9": "81/119"
+     },
+     "forward_to_turn": "7/19"
+    },
+    "epoch-3": {
+     "step": 15006,
+     "rows": 166,
+     "accuracy": 0.59,
+     "false_stop_rate": 0.026,
+     "recall": {
+      "0": "4/12",
+      "2": "0/12",
+      "3": "11/23",
+      "9": "83/119"
+     },
+     "forward_to_turn": "8/19"
+    }
+   },
+   "selected": "epoch-3, fixed in arms.json before training"
+  },
+  "command": "scripts/scenario_train.py --forward-to-turn-repeat 2, public weights, fresh LoRA rank 8",
+  "validation_note": "The 12 validation episodes give no left-turn instruction; their left rows undo the teacher's deliberate wrong right turns, so left recall there measures only that."
+ },
+ "adapter": {
+  "release": "openfly-episodes-v1",
+  "adapter_safetensors_sha256": "f77d44f60b6b2dd5d3d7b217bfaf45a311ede5cd09b2c5bebc6dd772adc1a56e",
+  "adapter_json_sha256": "7ddf7cfeb62a21e7354cb354edd9f93f37a3364b6032cc553bc8fc23d8b6e065"
+ },
+ "arms": {
+  "base-stop-go": {
+   "observation_policy": "stop_then_infer_v1",
+   "flights": 100,
+   "success": "10/100 (10%, Wilson 95% 6-17%)",
+   "oracle_success": "44/100 (44%, Wilson 95% 35-54%)",
+   "navigation_error_m": {
+    "mean": 110.8,
+    "median": 72.3
+   },
+   "spl_mean": 0.086,
+   "collision": "8/100 (8%, Wilson 95% 4-15%)",
+   "model_explicit_stop": "74/100 (74%, Wilson 95% 65-82%)",
+   "route_followed": "31/49 (63%, Wilson 95% 49-75%) of the flights whose route can be missed",
+   "navigation_error_flights": 99,
+   "speed": {
+    "flights_with_5_or_more_actions": 80,
+    "s_per_action_median": 12.5,
+    "path_speed_m_s_median": 0.63,
+    "same_direction_boundaries_in_motion": [
+     0,
+     2374
+    ],
+    "forward_boundaries_in_motion": [
+     0,
+     2118
+    ]
+   },
+   "groups": {
+    "legs": {
+     "1": "10/44",
+     "2": "0/56"
+    },
+    "turn": {
+     "none": "10/52",
+     "slight": "0/22",
+     "corner": "0/26"
+    },
+    "novel": {
+     "no": "10/89",
+     "yes": "0/11"
+    }
+   },
+   "outcomes": {
+    "STOP beyond 20 m": 35,
+    "route followed, STOP beyond 20 m": 13,
+    "wrong route, STOP": 12,
+    "route followed, no STOP": 12,
+    "success": 10,
+    "collision": 8,
+    "wrong route, no STOP": 5,
+    "no action flown": 4,
+    "program error": 1
+   },
+   "turns_per_flight_mean": 6.42,
+   "left_right_reversals_per_flight_mean": 0.05,
+   "flights_with_a_reversal": 2,
+   "model": "public OpenFly-Agent weights"
+  },
+  "base-continuous": {
+   "observation_policy": "forward_lead_preview_v1",
+   "flights": 100,
+   "success": "10/100 (10%, Wilson 95% 6-17%)",
+   "oracle_success": "41/100 (41%, Wilson 95% 32-51%)",
+   "navigation_error_m": {
+    "mean": 139.4,
+    "median": 80.6
+   },
+   "spl_mean": 0.088,
+   "collision": "8/100 (8%, Wilson 95% 4-15%)",
+   "model_explicit_stop": "75/100 (75%, Wilson 95% 66-82%)",
+   "route_followed": "30/50 (60%, Wilson 95% 46-72%) of the flights whose route can be missed",
+   "navigation_error_flights": 100,
+   "speed": {
+    "flights_with_5_or_more_actions": 80,
+    "s_per_action_median": 8.98,
+    "path_speed_m_s_median": 0.85,
+    "same_direction_boundaries_in_motion": [
+     2429,
+     2545
+    ],
+    "forward_boundaries_in_motion": [
+     2243,
+     2243
+    ]
+   },
+   "groups": {
+    "legs": {
+     "1": "10/44",
+     "2": "0/56"
+    },
+    "turn": {
+     "none": "10/52",
+     "slight": "0/22",
+     "corner": "0/26"
+    },
+    "novel": {
+     "no": "10/89",
+     "yes": "0/11"
+    }
+   },
+   "outcomes": {
+    "STOP beyond 20 m": 32,
+    "route followed, STOP beyond 20 m": 17,
+    "wrong route, STOP": 11,
+    "success": 10,
+    "collision": 8,
+    "route followed, no STOP": 8,
+    "wrong route, no STOP": 6,
+    "no action flown": 5,
+    "no STOP": 3
+   },
+   "turns_per_flight_mean": 6.6,
+   "left_right_reversals_per_flight_mean": 0.01,
+   "flights_with_a_reversal": 1,
+   "model": "public OpenFly-Agent weights"
+  },
+  "lora-continuous": {
+   "observation_policy": "action_start_v1",
+   "flights": 100,
+   "success": "67/100 (67%, Wilson 95% 57-75%)",
+   "oracle_success": "78/100 (78%, Wilson 95% 69-85%)",
+   "navigation_error_m": {
+    "mean": 35.9,
+    "median": 12.6
+   },
+   "spl_mean": 0.619,
+   "collision": "0/100 (0%, Wilson 95% 0-4%)",
+   "model_explicit_stop": "84/100 (84%, Wilson 95% 76-90%)",
+   "route_followed": "44/50 (88%, Wilson 95% 76-94%) of the flights whose route can be missed",
+   "navigation_error_flights": 100,
+   "speed": {
+    "flights_with_5_or_more_actions": 90,
+    "s_per_action_median": 9.22,
+    "path_speed_m_s_median": 0.82,
+    "same_direction_boundaries_in_motion": [
+     1905,
+     1905
+    ],
+    "forward_boundaries_in_motion": [
+     723,
+     723
+    ]
+   },
+   "groups": {
+    "legs": {
+     "1": "38/44",
+     "2": "29/56"
+    },
+    "turn": {
+     "none": "43/52",
+     "slight": "12/22",
+     "corner": "12/26"
+    },
+    "novel": {
+     "no": "67/89",
+     "yes": "0/11"
+    }
+   },
+   "outcomes": {
+    "success": 67,
+    "route followed, STOP beyond 20 m": 10,
+    "STOP beyond 20 m": 8,
+    "route followed, no STOP": 8,
+    "wrong route, STOP": 3,
+    "wrong route, no STOP": 3,
+    "program error": 1
+   },
+   "turns_per_flight_mean": 16.61,
+   "left_right_reversals_per_flight_mean": 2.04,
+   "flights_with_a_reversal": 25,
+   "model": {
+    "release": "openfly-episodes-v1",
+    "adapter_safetensors_sha256": "f77d44f60b6b2dd5d3d7b217bfaf45a311ede5cd09b2c5bebc6dd772adc1a56e"
+   }
+  }
+ },
+ "pairs_same_episodes": {
+  "base-stop-go vs base-continuous": {
+   "both": 5,
+   "only base-stop-go": 5,
+   "only base-continuous": 5,
+   "mcnemar_exact_two_sided_p": 1.0
+  },
+  "base-stop-go vs lora-continuous": {
+   "both": 8,
+   "only base-stop-go": 2,
+   "only lora-continuous": 59,
+   "mcnemar_exact_two_sided_p": 1.64e-15
+  },
+  "base-continuous vs lora-continuous": {
+   "both": 9,
+   "only base-continuous": 1,
+   "only lora-continuous": 58,
+   "mcnemar_exact_two_sided_p": 2.08e-16
+  }
+ },
+ "findings": [
+  "LoRA: 63.3% +- 4.0 (runs 67, 59, 64; pooled 190/300, Wilson 95% 57.7-68.6%) against 8.3% +- 2.1 for the official stop-and-go baseline (runs 10, 6, 9; pooled 25/300); flight by flight on the same episode and run, 170 are the LoRA's alone and 5 the baseline's (sign test p 5.6e-44); collisions 1.3 +- 1.5 per 100 against 10.7 +- 3.8.",
+  "Continuous execution alone keeps the public weights' success (10.3% +- 0.6 against 8.3% +- 2.1; 17 against 11 flights, sign test p 0.34) and cuts the time per action from 12.6 s to 9.0 s.",
+  "The public weights solve almost only straight one-leg episodes (stop-and-go 24 of 132 one-leg flights, 1 of 168 two-leg; continuous 31 and 0); the LoRA solves 109 of 132 and 81 of 168, and 71 of 144 flights with a turn.",
+  "Run-to-run spread: the LoRA solves 49 episodes in all three runs, 28 in one or two, 23 in none; the same starts give different flights because physical flight is not frame-deterministic.",
+  "Training data: teacher rows alone give 37/100; one DAgger round gives 63.3%; a second round did not improve closed-loop validation success.",
+  "Novel leg pairs: 0 of 33 for every arm.",
+  "Run 1: The LoRA's most common failure is a STOP more than 20 m from the goal (21 of 33), then running out of actions on the route (8). 13 of its failures swing left and right, many times each (mean 5.09 reversals per failure against 0.54 per success).",
+  "Run 1: The public weights' main failure is a STOP more than 20 m from the goal (60 of 90 stop-go, 60 of 90 continuous); base-stop-go lost one flight to a program error before take-off and 4 to a STOP before any action, base-continuous 5 to a STOP before any action."
+ ],
+ "failure_notes": {
+  "base-stop-go": "outcomes as compare.md; one program failure counted (w1w2-035, static camera binding failed before take-off); collisions 8, three of them on the n2n3 street below the skyscrapers.",
+  "base-continuous": "collisions 8, five on the n2n3 street; frequent overshoot past the goal.",
+  "lora-continuous": "33 failures: 21 STOPs beyond 20 m (10 on the route, 8 where the route cannot be missed, 3 off it), 8 out of actions on the route, 3 off the route without STOP, 1 program error (w1w2-065); 11 of them novel pairs."
+ },
+ "limits": "One map and about a dozen landmarks; 100 episodes per arm from 25 legs, so episodes of one leg are alike; vehicle state from the simulator; obstacle avoidance only by flying 5 m over the roofs; the LoRA and continuous execution are measured together in the LoRA arm. Duplicate anchors for one landmark (billboard/billboard-c, lattice/lattice-n, yellow-w/yellow-s) make legs s1~c2, s2~c3 and x05~x08 alike: the novel test episode s1s2-065 starts 3.4 m from the trained c2c3-070 with the same goal and words, so the novel group is in effect 10 episodes of 4 pairs (all failed). base-stop-go's navigation error is over 99 flights (the camera failure has none).",
+ "repeats": {
+  "what": "Every arm flies eval-test-v1 three times. Run 1 is eval-test-02 (flown at e157099, rescored at aad272b); runs 2 and 3 are eval-test-03 and eval-test-04, flown at aad272b. Mean and sample SD over the runs; every flight matched its arm plan. Program errors count as failures; program_failures_counted lists them.",
+  "arms": {
+   "base-stop-go": {
+    "runs": {
+     "run-1": {
+      "SR": 10,
+      "OSR": 44,
+      "NE_mean_m": 110.8,
+      "SPL": 0.086,
+      "collisions": 8,
+      "s_per_action_median": 12.5
+     },
+     "run-2": {
+      "SR": 6,
+      "OSR": 43,
+      "NE_mean_m": 142.1,
+      "SPL": 0.052,
+      "collisions": 15,
+      "s_per_action_median": 12.5
+     },
+     "run-3": {
+      "SR": 9,
+      "OSR": 47,
+      "NE_mean_m": 151.1,
+      "SPL": 0.079,
+      "collisions": 9,
+      "s_per_action_median": 12.7
+     }
+    },
+    "over_runs": {
+     "SR": {
+      "mean": 8.3,
+      "sd": 2.1
+     },
+     "OSR": {
+      "mean": 44.7,
+      "sd": 2.1
+     },
+     "NE_mean_m": {
+      "mean": 134.7,
+      "sd": 21.2
+     },
+     "SPL": {
+      "mean": 0.072,
+      "sd": 0.018
+     },
+     "collisions": {
+      "mean": 10.7,
+      "sd": 3.8
+     },
+     "s_per_action_median": {
+      "mean": 12.6,
+      "sd": 0.1
+     }
+    },
+    "pooled_SR": "25/300 (8.3%, Wilson 95% 5.7-12.0%)",
+    "episodes_by_successes": {
+     "0": 87,
+     "1": 5,
+     "2": 4,
+     "3": 4
+    },
+    "program_failures_counted": {
+     "run-1": [
+      "w1w2-035: RuntimeError: Static onboard camera binding failed"
+     ],
+     "run-2": [
+      "b2-065: no metrics (exit 1)",
+      "n2n3-085: RuntimeError: Static onboard camera binding failed"
+     ],
+     "run-3": [
+      "n2n3-045: TimeoutError: Request timed out"
+     ]
+    }
+   },
+   "base-continuous": {
+    "runs": {
+     "run-1": {
+      "SR": 10,
+      "OSR": 41,
+      "NE_mean_m": 139.4,
+      "SPL": 0.088,
+      "collisions": 8,
+      "s_per_action_median": 9.0
+     },
+     "run-2": {
+      "SR": 10,
+      "OSR": 44,
+      "NE_mean_m": 115.8,
+      "SPL": 0.089,
+      "collisions": 7,
+      "s_per_action_median": 9.0
+     },
+     "run-3": {
+      "SR": 11,
+      "OSR": 45,
+      "NE_mean_m": 142.5,
+      "SPL": 0.099,
+      "collisions": 8,
+      "s_per_action_median": 9.0
+     }
+    },
+    "over_runs": {
+     "SR": {
+      "mean": 10.3,
+      "sd": 0.6
+     },
+     "OSR": {
+      "mean": 43.3,
+      "sd": 2.1
+     },
+     "NE_mean_m": {
+      "mean": 132.6,
+      "sd": 14.6
+     },
+     "SPL": {
+      "mean": 0.092,
+      "sd": 0.006
+     },
+     "collisions": {
+      "mean": 7.7,
+      "sd": 0.6
+     },
+     "s_per_action_median": {
+      "mean": 9.0,
+      "sd": 0.0
+     }
+    },
+    "pooled_SR": "31/300 (10.3%, Wilson 95% 7.4-14.3%)",
+    "episodes_by_successes": {
+     "0": 86,
+     "1": 3,
+     "2": 5,
+     "3": 6
+    },
+    "program_failures_counted": {
+     "run-1": [],
+     "run-2": [
+      "b2b3-045: TimeoutError: Request timed out",
+      "s2-085: TimeoutError: Request timed out",
+      "x04x03-025: TimeoutError: Request timed out",
+      "x07e2-025: no metrics (exit 1)"
+     ],
+     "run-3": []
+    }
+   },
+   "lora-continuous": {
+    "runs": {
+     "run-1": {
+      "SR": 67,
+      "OSR": 78,
+      "NE_mean_m": 35.9,
+      "SPL": 0.619,
+      "collisions": 0,
+      "s_per_action_median": 9.2
+     },
+     "run-2": {
+      "SR": 59,
+      "OSR": 73,
+      "NE_mean_m": 35.6,
+      "SPL": 0.56,
+      "collisions": 3,
+      "s_per_action_median": 8.9
+     },
+     "run-3": {
+      "SR": 64,
+      "OSR": 78,
+      "NE_mean_m": 38.6,
+      "SPL": 0.58,
+      "collisions": 1,
+      "s_per_action_median": 9.1
+     }
+    },
+    "over_runs": {
+     "SR": {
+      "mean": 63.3,
+      "sd": 4.0
+     },
+     "OSR": {
+      "mean": 76.3,
+      "sd": 2.9
+     },
+     "NE_mean_m": {
+      "mean": 36.7,
+      "sd": 1.7
+     },
+     "SPL": {
+      "mean": 0.586,
+      "sd": 0.03
+     },
+     "collisions": {
+      "mean": 1.3,
+      "sd": 1.5
+     },
+     "s_per_action_median": {
+      "mean": 9.1,
+      "sd": 0.2
+     }
+    },
+    "pooled_SR": "190/300 (63.3%, Wilson 95% 57.7-68.6%)",
+    "episodes_by_successes": {
+     "0": 23,
+     "1": 13,
+     "2": 15,
+     "3": 49
+    },
+    "program_failures_counted": {
+     "run-1": [
+      "w1w2-065: TimeoutError: Request timed out"
+     ],
+     "run-2": [],
+     "run-3": []
+    }
+   },
+   "lora-r1-continuous": {
+    "runs": {
+     "run-2": {
+      "SR": 37,
+      "OSR": 52,
+      "NE_mean_m": 42.2,
+      "SPL": 0.354,
+      "collisions": 2,
+      "s_per_action_median": 9.5
+     }
+    },
+    "over_runs": {
+     "SR": {
+      "mean": 37,
+      "sd": null
+     },
+     "OSR": {
+      "mean": 52,
+      "sd": null
+     },
+     "NE_mean_m": {
+      "mean": 42.2,
+      "sd": null
+     },
+     "SPL": {
+      "mean": 0.354,
+      "sd": null
+     },
+     "collisions": {
+      "mean": 2,
+      "sd": null
+     },
+     "s_per_action_median": {
+      "mean": 9.5,
+      "sd": null
+     }
+    },
+    "pooled_SR": "37/100 (37.0%, Wilson 95% 28.2-46.8%)",
+    "episodes_by_successes": {
+     "0": 63,
+     "1": 37
+    },
+    "program_failures_counted": {
+     "run-2": [
+      "s2s3-085: RuntimeError: Static onboard camera binding failed",
+      "x07e2-055: RuntimeError: Static onboard camera binding failed"
+     ]
+    }
+   }
+  },
+  "pairs_same_flights": {
+   "lora vs stop-go": {
+    "runs": [
+     "run-1",
+     "run-2",
+     "run-3"
+    ],
+    "lora-continuous only": 170,
+    "base-stop-go only": 5,
+    "sign_test_p": 5.6e-44
+   },
+   "lora vs base-continuous": {
+    "runs": [
+     "run-1",
+     "run-2",
+     "run-3"
+    ],
+    "lora-continuous only": 162,
+    "base-continuous only": 3,
+    "sign_test_p": 3.2e-44
+   },
+   "base-continuous vs stop-go": {
+    "runs": [
+     "run-1",
+     "run-2",
+     "run-3"
+    ],
+    "base-continuous only": 17,
+    "base-stop-go only": 11,
+    "sign_test_p": 0.34
+   },
+   "lora vs lora-r1 (run 2)": {
+    "runs": [
+     "run-2"
+    ],
+    "lora-continuous only": 32,
+    "lora-r1-continuous only": 10,
+    "sign_test_p": 0.00094
+   }
+  }
+ },
+ "training_rounds": {
+  "lora-r1-continuous (teacher rows only, train-r1/epoch-2)": "37/100 (37%) on run 2",
+  "lora-continuous (+ one DAgger round, train-v1/epoch-3, released)": "63.3% +- 4.0 over three runs",
+  "second DAgger round (train-v2/epoch-3, 5922 rows)": "14/36 on 12 validation episodes x 3 jittered starts, tied with train-v1 (14/36); not adopted under the rule fixed before the flights (outputs plan-02.json); not flown on the test set"
+ }
+}

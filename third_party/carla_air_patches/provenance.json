@@ -1,0 +1,350 @@
+{
+  "source_path": "~/下载/CarlaAir-main/Unreal/CarlaUE4/Plugins/AirSim/Source/Vehicles/Multirotor/MultirotorPawnSimApi.cpp",
+  "source_sha256": "98cbcf854538ce26a025bfb1b515b62c0864d80a77ae60eebc0c45ed8d3dd8b4",
+  "patch_sha256": "b8e258aafc3306c4a71b5a82060f1949ecd50463fcad56133e7a9930cb30f2d6",
+  "deployed": false,
+  "compiled": false,
+  "binary_source_match_verified": false,
+  "purpose": "Restrict ground correction to upward-facing contact within clearance; exclude overhead structures. Does not disable collision.",
+  "limitations": [
+    "No UE toolchain identified; patch not in Shipping binary.",
+    "Deep terrain penetration is intentionally not recovered by teleportation.",
+    "Needs compiled integration tests: flat ground, slope, canopy/roof overhead, terrain penetration."
+  ],
+  "shipping_build_id": "b7d1af46ac820218",
+  "bundled_debug_build_id": "ea9cf5b39da1c1ef",
+  "debug_matches_shipping": false,
+  "deployment_blocker": "No identified UE4 build environment. Bundled debug file BuildID differs from Shipping, so its addresses cannot be assumed valid.",
+  "deployment_recheck": {
+    "checked_at": "2026-10-24T22:49:22.445026+08:00",
+    "patch_dry_run_passed": true,
+    "source_hash_unchanged": true,
+    "patch_hash_unchanged": true,
+    "available_toolchain_found": false,
+    "checked_tool_names": [
+      "UE4Editor",
+      "UnrealEditor",
+      "UnrealBuildTool"
+    ],
+    "UE4_ROOT_or_CARLA_ROOT_set": false,
+    "upstream_source_url": "https://raw.githubusercontent.com/louiszengCN/CarlaAir/main/Unreal/CarlaUE4/Plugins/AirSim/Source/Vehicles/Multirotor/MultirotorPawnSimApi.cpp",
+    "upstream_source_sha256": "98cbcf854538ce26a025bfb1b515b62c0864d80a77ae60eebc0c45ed8d3dd8b4",
+    "upstream_still_contains_overhead_ray": true,
+    "existing_patch_reused": true,
+    "source_and_binary_modified": false,
+    "runtime_failure_evidence": "outputs/runs/official-pose-kinematic-training-candidate-museum-simple-20261024-224329-0ce9cd08/simulator/closed_loop/summary.json",
+    "cause_boundary": "10.665m unsolicited upward displacement matches local/upstream clamp behavior; causal binary verification still requires a compiled build."
+  },
+  "build_resource_check": {
+    "memory": {
+      "MemTotal": "16039900 kB",
+      "MemAvailable": "9690804 kB",
+      "SwapTotal": "0 kB"
+    },
+    "project_disk_gib": {
+      "total": 195.97,
+      "free": 72.0
+    },
+    "tools": {
+      "UE4Editor": null,
+      "UnrealBuildTool": null,
+      "clang-10": null,
+      "clang": null,
+      "cmake": "/usr/bin/cmake",
+      "make": "/usr/bin/make"
+    },
+    "known_engine_paths": {
+      "~/UnrealEngine": false,
+      "~/UnrealEngine_4.26": false,
+      "/opt/UnrealEngine": false,
+      "~/下载/UnrealEngine": false
+    },
+    "goal_completed": false
+  },
+  "rebuild_feasibility": {
+    "checked_at": "2026-10-24T23:46:17.644070+08:00",
+    "user_authorized_recompilation": true,
+    "large_resource_download_and_system_install_not_started": true,
+    "current_free_gib": 72.01,
+    "official_documented_free_space_gb": 130,
+    "official_guide": "https://carla.readthedocs.io/en/0.9.16/build_linux/",
+    "existing_source_size_approx_mib": 482,
+    "existing_packaged_simulator_size_approx_gib": 18,
+    "standalone_airsim_so_found_in_packaged_carlaue4": false,
+    "ue_source_requires_user_epic_github_access": true,
+    "memory_conclusion": "16GB is not proven incapable; needs bounded compiler parallelism and empirical memory checks. Do not equate the local guide 32GB recommendation with a proven hard limit.",
+    "ready_to_download_or_build": false,
+    "next_required_inputs": [
+      "A build location with at least the documented 130GB free; allow extra working margin. Prefer native Linux filesystem.",
+      "User-completed Epic/GitHub access to the CARLA UE4.26 fork."
+    ],
+    "preserved": [
+      "Current working model weights and simulator",
+      "User partitions and files",
+      "Current system dependencies"
+    ]
+  },
+  "current_rebuild_assessment": {
+    "checked_at_utc": "2026-10-29T10:47:31.137945+00:00",
+    "user_decision": "Continue the same underpass task and reassess a platform rebuild; no route substitution.",
+    "source_archive_declared_revision": "d70247b52043d6eadb849ea41cac861ad8567dba",
+    "source_matches_archive_file_count": 2357,
+    "source_sha256": "98cbcf854538ce26a025bfb1b515b62c0864d80a77ae60eebc0c45ed8d3dd8b4",
+    "patch_sha256": "b8e258aafc3306c4a71b5a82060f1949ecd50463fcad56133e7a9930cb30f2d6",
+    "source_and_existing_patch_unchanged": true,
+    "shipping_source_commit_match_verified": false,
+    "existing_patch_reused": true,
+    "build_environment_available": false,
+    "free_disk_gib": 54.69,
+    "ram_total_gib": 15.3,
+    "ram_available_gib_approx": 8.2,
+    "swap_gib": 0,
+    "missing": [
+      "Compatible CARLA UE4.26 fork, UBT/UAT/editor/toolchain",
+      "Complete project dependencies and uncooked assets",
+      "Build location with sufficient space; current ext4 free55GiB below official100GB guidance"
+    ],
+    "official_build_guidance": {
+      "url": "https://github.com/louiszengCN/CarlaAir/blob/main/CarlaAir_Release/source/BUILD_GUIDE.md",
+      "ram_gb": 32,
+      "free_disk_gb": 100,
+      "commands_verified_executable": false
+    },
+    "local_guidance_limitations": "Some guide make/module commands do not match local Makefile/BuildCarlaUE4.sh; do not execute them blindly.",
+    "shipping_airsim_linkage": "Static registration in main ELF, no replaceable AirSim .so located",
+    "download_system_install_mount_or_recompile_started": false,
+    "integration_tests_pending": [
+      "Flat-ground native takeoff, hold and contact landing",
+      "Current underpass at3m with collision retained",
+      "Landing on a surface above the spawn elevation",
+      "Wall/ceiling/slope/deep-penetration checks",
+      "Continuous actual/estimated-pose agreement and no unsolicited large jump"
+    ]
+  },
+  "shipping_binary_fix": {
+    "patch_id": "shipping-ground-ray-start-5cm-v1",
+    "applied": true,
+    "created": true,
+    "source": "~/CarlaAir-v0.1.7/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping",
+    "source_sha256": "cbc11fed19fd3cbf70b927aee3540ddafafda400016f4de8c5c8959c6b3c6ef3",
+    "target": "~/CarlaAir-v0.1.7/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping-ground-ray-fix",
+    "target_sha256": "c8ba01210047c3a56a84f7ab80f228c0e529e285e83456bbece8e6dcc94ffbd9",
+    "source_unchanged": true,
+    "instruction_address": "0x2bb6de3",
+    "instruction_file_offset": "0x29b5de3",
+    "before": "f3 0f 10 1d 2d 76 eb fd",
+    "after": "f3 0f 10 1d d9 78 eb fd",
+    "changed_bytes": [
+      {
+        "offset": "0x29b5de7",
+        "before": 45,
+        "after": 217
+      },
+      {
+        "offset": "0x29b5de8",
+        "before": 118,
+        "after": 120
+      }
+    ],
+    "scope": "Function-local ray start +10000cm to +5cm; all other binary bytes retained.",
+    "limitations": "Not the full bounded source patch; deep terrain penetration and near-surface correction need regression tests.",
+    "physics_validation_passed": false,
+    "official_release": false,
+    "local_physics_qualification": {
+      "native_route_completed": true,
+      "side_collision_blocked": true,
+      "ceiling_collision_blocked": true,
+      "evidence_status": "outputs/underpass-status.json",
+      "full_platform_regression_completed": false,
+      "note": "Only frozen native route and deliberate side/ceiling collision cases qualified. General terrain/landing regressions and abnormal simulator shutdown remain unresolved."
+    }
+  },
+  "shipping_compact_symbol_link": {
+    "created_at_utc": "2026-10-31T14:18:34.660723+00:00",
+    "symlink": "~/CarlaAir-v0.1.7/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping-ground-ray-fix.sym",
+    "target": "CarlaUE4-Linux-Shipping.sym",
+    "original_symbol_sha256": "b303c4ff575dddec5e579341e69d085c6a3798aec5f405e8376bba10f578b470",
+    "original_symbol_bytes": 83020748,
+    "executable_build_ids": {
+      "CarlaUE4-Linux-Shipping": "b7d1af46ac820218",
+      "CarlaUE4-Linux-Shipping-ground-ray-fix": "b7d1af46ac820218"
+    },
+    "sym_format": "UE compact: uint32 count, records of address:uint64,line:int32,filename_offset:int32,symbol_offset:int32, followed by newline-delimited strings",
+    "sym_contains_build_id": false,
+    "address_compatibility_evidence": {
+      "elf_load_base": "0x200000",
+      "entry_point": "0x284c000",
+      "sym_start_relative_address": "0x264c000",
+      "exported_name_and_address_exact_matches": 150,
+      "sampled_exported_functions": 256,
+      "patched_instruction_va": "0x2bb6de3",
+      "patched_instruction_symbol": "MultirotorPawnSimApi::updateRendering(float)",
+      "patched_instruction_line": 138
+    },
+    "binary_layout_unchanged": true,
+    "changed_executable_file_offsets": [
+      "0x29b5de7",
+      "0x29b5de8"
+    ],
+    "matching_original_and_patched_sha256_verified": true,
+    "large_resource_downloaded": false,
+    "original_package_file_modified": false,
+    "purpose": "Allow the existing Unreal crash handler to resolve the patched executable basename to matching existing compact symbols. Does not fix or relabel SIGSEGV.",
+    "bundled_debug_file_not_used": "Separate .debug file has CRC/BuildID mismatch; no .debug symlink created."
+  },
+  "shipping_shutdown_fix": {
+    "patch_id": "shipping-vulkan-dump-memory-v1",
+    "applied": true,
+    "official_release": false,
+    "scope": "VulkanRHI::FMemoryManager::DumpMemory diagnostics only; allocation and cleanup retained.",
+    "variants": [
+      {
+        "source": "~/CarlaAir-v0.1.7/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping",
+        "source_sha256": "cbc11fed19fd3cbf70b927aee3540ddafafda400016f4de8c5c8959c6b3c6ef3",
+        "target": "~/CarlaAir-v0.1.7/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping-shutdown-fix",
+        "target_sha256": "c729f155837970f52e6ec149fb1ddb5b74df3246f95fc170ba41c16a94555c90",
+        "created": true,
+        "source_unchanged": true,
+        "instructions": [
+          {
+            "address": "0x4929662",
+            "file_offset": "0x4728662",
+            "before": "66 2e 0f 1f 84 00 00 00 00 00 0f 1f 40 00",
+            "after": "48 85 c0 74 09 48 63 a8 d8 00 00 00 eb 17"
+          },
+          {
+            "address": "0x4929680",
+            "file_offset": "0x4728680",
+            "before": "48 63 a8 d8 00 00 00",
+            "after": "e9 dd ff ff ff 90 90"
+          },
+          {
+            "address": "0x4929cb0",
+            "file_offset": "0x4728cb0",
+            "before": "48 8b 04 f0",
+            "after": "4a 8b 04 e8"
+          }
+        ],
+        "changed_bytes": 22
+      },
+      {
+        "source": "~/CarlaAir-v0.1.7/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping-ground-ray-fix",
+        "source_sha256": "c8ba01210047c3a56a84f7ab80f228c0e529e285e83456bbece8e6dcc94ffbd9",
+        "target": "~/CarlaAir-v0.1.7/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping-ground-ray-fix-shutdown-fix",
+        "target_sha256": "6e2e6443a35c0e30bfa4185a5e9d78cda225762d4cddca459addb3ad3e15244f",
+        "created": true,
+        "source_unchanged": true,
+        "instructions": [
+          {
+            "address": "0x4929662",
+            "file_offset": "0x4728662",
+            "before": "66 2e 0f 1f 84 00 00 00 00 00 0f 1f 40 00",
+            "after": "48 85 c0 74 09 48 63 a8 d8 00 00 00 eb 17"
+          },
+          {
+            "address": "0x4929680",
+            "file_offset": "0x4728680",
+            "before": "48 63 a8 d8 00 00 00",
+            "after": "e9 dd ff ff ff 90 90"
+          },
+          {
+            "address": "0x4929cb0",
+            "file_offset": "0x4728cb0",
+            "before": "48 8b 04 f0",
+            "after": "4a 8b 04 e8"
+          }
+        ],
+        "changed_bytes": 22
+      }
+    ],
+    "diagnosis_and_validation": "outputs/diagnostics/shutdown-20261102-205915/verification.json",
+    "source_reference": "https://github.com/CFHH/UnrealEngine-4.26/blob/main/Engine/Source/Runtime/VulkanRHI/Private/VulkanMemory.cpp",
+    "binary_source_commit_match_claimed": false,
+    "local_validation": {
+      "passed": true,
+      "report": "outputs/diagnostics/shutdown-20261102-205915/verification.json",
+      "native_window_exit_code": 0,
+      "control_full_lifecycle_passed": true,
+      "replay_full_lifecycle_passed": true,
+      "replay_actions": 26,
+      "shutdown_exception_used": false,
+      "original_binaries_unchanged": true
+    }
+  },
+  "shipping_camera_detach_fix": {
+    "patch_id": "shipping-external-camera-detach-v1",
+    "applied": true,
+    "official_release": false,
+    "scope": "ExternalCamera presentation attachment only; model cameras and flight code unchanged.",
+    "real_view_switch_verified": true,
+    "variants": [
+      {
+        "source": "~/CarlaAir-v0.1.7/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping-shutdown-fix",
+        "source_sha256": "c729f155837970f52e6ec149fb1ddb5b74df3246f95fc170ba41c16a94555c90",
+        "target": "~/CarlaAir-v0.1.7/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping-shutdown-fix-camera-detach-fix",
+        "target_sha256": "7c9ac741b55c805fbd9ff7fcc5a0b3c5b048134cdc27b948a4beb8d09599f483",
+        "created": true,
+        "source_unchanged": true,
+        "instructions": [
+          {
+            "address": "0x2b77d53",
+            "file_offset": "0x2976d53",
+            "before": "48 83 bb 50 02 00 00 00 0f 84 e4 01 00 00 48 8b bb 28 02 00 00 48 8b 87 30 01 00 00 48 8b 80 c0 00 00 00 48 3b 83 20 02 00 00 0f 85 c2 01 00 00 be e8 37 28 07 e8 53 b5 4e 02 48 8b bb 28 02 00 00 48 8b b3 50 02 00 00 ba d8 37 28 07 31 c9 48 83 c4 18 5b 41 5e e9 72 b2 4e 02",
+            "after": "48 8b bb 28 02 00 00 48 8b 87 30 01 00 00 48 8b 80 c0 00 00 00 48 3b 83 20 02 00 00 0f 85 d0 01 00 00 be ec 37 28 07 e8 61 b5 4e 02 48 8b b3 50 02 00 00 48 85 f6 0f 84 b6 01 00 00 48 8b bb 28 02 00 00 ba dc 37 28 07 31 c9 e8 7e b2 4e 02 e9 9e 01 00 00 90 90 90 90 90 90 90",
+            "function": "attachSpringArm(false)"
+          },
+          {
+            "address": "0x2b77f8d",
+            "file_offset": "0x2976f8d",
+            "before": "49 83 bf 50 02 00 00 00 74 73 49 8b bf 28 02 00 00 48 8b 87 30 01 00 00 48 8b 80 c0 00 00 00 49 3b 87 20 02 00 00 75 55 be e8 37 28 07 e8 21 b3 4e 02 49 8b bf 28 02 00 00 49 8b b7 50 02 00 00 ba d8 37 28 07 31 c9 e8 47 b0 4e 02",
+            "after": "49 8b bf 28 02 00 00 48 8b 87 30 01 00 00 48 8b 80 c0 00 00 00 49 3b 87 20 02 00 00 75 2e be ec 37 28 07 e8 2b b3 4e 02 49 8b b7 50 02 00 00 48 85 f6 74 18 49 8b bf 28 02 00 00 ba dc 37 28 07 31 c9 e8 4c b0 4e 02 eb 03 90 90 90",
+            "function": "setMode inline"
+          }
+        ]
+      },
+      {
+        "source": "~/CarlaAir-v0.1.7/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping-ground-ray-fix-shutdown-fix",
+        "source_sha256": "6e2e6443a35c0e30bfa4185a5e9d78cda225762d4cddca459addb3ad3e15244f",
+        "target": "~/CarlaAir-v0.1.7/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping-ground-ray-fix-shutdown-fix-camera-detach-fix",
+        "target_sha256": "650205b279c61029fb0a6714cc6a6f5cf27d7dd164bc8acb5bf06817c915d4f4",
+        "created": true,
+        "source_unchanged": true,
+        "instructions": [
+          {
+            "address": "0x2b77d53",
+            "file_offset": "0x2976d53",
+            "before": "48 83 bb 50 02 00 00 00 0f 84 e4 01 00 00 48 8b bb 28 02 00 00 48 8b 87 30 01 00 00 48 8b 80 c0 00 00 00 48 3b 83 20 02 00 00 0f 85 c2 01 00 00 be e8 37 28 07 e8 53 b5 4e 02 48 8b bb 28 02 00 00 48 8b b3 50 02 00 00 ba d8 37 28 07 31 c9 48 83 c4 18 5b 41 5e e9 72 b2 4e 02",
+            "after": "48 8b bb 28 02 00 00 48 8b 87 30 01 00 00 48 8b 80 c0 00 00 00 48 3b 83 20 02 00 00 0f 85 d0 01 00 00 be ec 37 28 07 e8 61 b5 4e 02 48 8b b3 50 02 00 00 48 85 f6 0f 84 b6 01 00 00 48 8b bb 28 02 00 00 ba dc 37 28 07 31 c9 e8 7e b2 4e 02 e9 9e 01 00 00 90 90 90 90 90 90 90",
+            "function": "attachSpringArm(false)"
+          },
+          {
+            "address": "0x2b77f8d",
+            "file_offset": "0x2976f8d",
+            "before": "49 83 bf 50 02 00 00 00 74 73 49 8b bf 28 02 00 00 48 8b 87 30 01 00 00 48 8b 80 c0 00 00 00 49 3b 87 20 02 00 00 75 55 be e8 37 28 07 e8 21 b3 4e 02 49 8b bf 28 02 00 00 49 8b b7 50 02 00 00 ba d8 37 28 07 31 c9 e8 47 b0 4e 02",
+            "after": "49 8b bf 28 02 00 00 48 8b 87 30 01 00 00 48 8b 80 c0 00 00 00 49 3b 87 20 02 00 00 75 2e be ec 37 28 07 e8 2b b3 4e 02 49 8b b7 50 02 00 00 48 85 f6 74 18 49 8b bf 28 02 00 00 ba dc 37 28 07 31 c9 e8 4c b0 4e 02 eb 03 90 90 90",
+            "function": "setMode inline"
+          }
+        ]
+      }
+    ],
+    "verification": {
+      "run": "outputs/runs/super-velocity-replay-20261103-002735-b0c1a129",
+      "passed": true,
+      "global_hold_s": 21.116210273001343,
+      "vehicle_displacement_m": 5.617904641180057,
+      "persistence_checks": 5,
+      "all_persistence_checks_passed": true,
+      "hotkey_switches": [
+        "global",
+        "native"
+      ],
+      "window_size": [
+        2478,
+        1536
+      ],
+      "model_camera_or_flight_commands_sent": 0,
+      "evidence_sha256": "921edb1eee12a4b47ac69c207c9a125afb63ed53302b1c0a4fac9d0be2f0b2b4",
+      "visual_pixel_reviewed": false
+    }
+  }
+}

@@ -1,0 +1,7367 @@
+{
+ "schema": "exp04_episodes_v1",
+ "frozen": "2026-11-25T22:27:51",
+ "git_commit": "3e229b469ff7870eaa68d4a9e45bc4aabd65ded6",
+ "legs_table": {
+  "path": "configs/maps/Town10HD/landmarks.json",
+  "sha256": "8af6694a422801e9e259c99ed50c63d14825a52e3142d8f44af385dc48bd9bf3"
+ },
+ "roofs": {
+  "path": "configs/maps/Town10HD/roofs.json",
+  "sha256": "bb42f5ec99cfdb0e10ab5904b84fac2f2ef88e1d92a8568e75eb55391b920e71"
+ },
+ "columns": {
+  "path": "outputs/experiments/exp04-official-episodes/survey/columns-v2.json",
+  "sha256": "bc51d885ea7ceb9efd1ebc297572d9e8bd1a745e6a3ca246357310bd5a310ed4"
+ },
+ "review": {
+  "path": "outputs/experiments/exp04-official-episodes/survey/review.json",
+  "sha256": "9a06373c2db745255f7bb41ae76a98ee5557beb4e3fb6584b66d0be1fb904a1c"
+ },
+ "novel_pairs": [
+  "b2+b3",
+  "e1+c2",
+  "s1+s2",
+  "x01+c2",
+  "x08+x07"
+ ],
+ "counts": {
+  "candidates": 437,
+  "refused_starts": 206,
+  "kept": 231,
+  "train": 88,
+  "validation": 12,
+  "test": 100,
+  "test_one_leg": 44
+ },
+ "refused": {
+  "b1b2-035": "take-off rectangle",
+  "b1b2-040": "take-off rectangle",
+  "b2-030": "take-off rectangle",
+  "b2-035": "take-off rectangle",
+  "b2-040": "take-off rectangle",
+  "b2-100": "take-off rectangle",
+  "b2-105": "take-off rectangle",
+  "b2-110": "take-off rectangle",
+  "b2b3-030": "take-off rectangle",
+  "b2b3-035": "take-off rectangle",
+  "b2b3-040": "take-off rectangle",
+  "b3-060": "take-off rectangle",
+  "b3-065": "take-off rectangle",
+  "b3-070": "take-off rectangle",
+  "b3-075": "take-off rectangle",
+  "b3-080": "take-off rectangle",
+  "b3-085": "take-off rectangle",
+  "c2-050": "take-off rectangle",
+  "c2-055": "take-off rectangle",
+  "c2-060": "take-off rectangle",
+  "c2-065": "take-off rectangle",
+  "c2c3-020": "take-off rectangle",
+  "c2c3-050": "take-off rectangle",
+  "c2c3-055": "take-off rectangle",
+  "c2c3-060": "take-off rectangle",
+  "c2c3-065": "take-off rectangle",
+  "c3-040": "take-off rectangle",
+  "c3-045": "take-off rectangle",
+  "c3-050": "take-off rectangle",
+  "c3-055": "take-off rectangle",
+  "c3-070": "take-off rectangle",
+  "c3-075": "take-off rectangle",
+  "c3-090": "take-off rectangle",
+  "c3s3-040": "take-off rectangle",
+  "c3s3-045": "take-off rectangle",
+  "c3s3-050": "take-off rectangle",
+  "c3s3-055": "take-off rectangle",
+  "c3s3-070": "take-off rectangle",
+  "c3s3-075": "take-off rectangle",
+  "e1-035": "take-off rectangle",
+  "e1-040": "take-off rectangle",
+  "e1-055": "take-off rectangle",
+  "e1-070": "take-off rectangle",
+  "e1-075": "take-off rectangle",
+  "e1c2-035": "take-off rectangle",
+  "e1c2-040": "take-off rectangle",
+  "e1c2-055": "take-off rectangle",
+  "e1c2-070": "take-off rectangle",
+  "e1c2-075": "take-off rectangle",
+  "e1e2-035": "take-off rectangle",
+  "e1e2-040": "take-off rectangle",
+  "e1e2-055": "take-off rectangle",
+  "e1e2-070": "take-off rectangle",
+  "e1e2-075": "take-off rectangle",
+  "e2-035": "take-off rectangle",
+  "e2e3-035": "take-off rectangle",
+  "e3-035": "take-off rectangle",
+  "e3-040": "take-off rectangle",
+  "n2n3-020": "take-off rectangle",
+  "n2n3-035": "take-off rectangle",
+  "n2n3-040": "take-off rectangle",
+  "n2n3-050": "take-off rectangle",
+  "n2n3-055": "take-off rectangle",
+  "n2n3-060": "take-off rectangle",
+  "n2n3-075": "take-off rectangle",
+  "n2n3-080": "take-off rectangle",
+  "s1-045": "take-off rectangle",
+  "s1-050": "take-off rectangle",
+  "s1-055": "take-off rectangle",
+  "s1-060": "take-off rectangle",
+  "s1s2-020": "take-off rectangle",
+  "s1s2-045": "take-off rectangle",
+  "s1s2-050": "take-off rectangle",
+  "s1s2-055": "take-off rectangle",
+  "s1s2-060": "take-off rectangle",
+  "s2-035": "take-off rectangle",
+  "s2-040": "take-off rectangle",
+  "s2-045": "take-off rectangle",
+  "s2-050": "take-off rectangle",
+  "s2-055": "take-off rectangle",
+  "s2-070": "take-off rectangle",
+  "s2-075": "take-off rectangle",
+  "s2-090": "take-off rectangle",
+  "s2s3-035": "take-off rectangle",
+  "s2s3-040": "take-off rectangle",
+  "s2s3-045": "take-off rectangle",
+  "s2s3-050": "take-off rectangle",
+  "s2s3-055": "take-off rectangle",
+  "s2s3-070": "take-off rectangle",
+  "s2s3-075": "take-off rectangle",
+  "s3-035": "take-off rectangle",
+  "s3-040": "take-off rectangle",
+  "s3-045": "take-off rectangle",
+  "s3-050": "take-off rectangle",
+  "s3-055": "take-off rectangle",
+  "s3-060": "take-off rectangle",
+  "s3-065": "take-off rectangle",
+  "s3-070": "take-off rectangle",
+  "s3-075": "take-off rectangle",
+  "s3-080": "take-off rectangle",
+  "w1-070": "take-off rectangle",
+  "w1w2-070": "take-off rectangle",
+  "w2-050": "take-off rectangle",
+  "w2-055": "take-off rectangle",
+  "w2-060": "take-off rectangle",
+  "w2-070": "take-off rectangle",
+  "w2-075": "take-off rectangle",
+  "w2w3-050": "take-off rectangle",
+  "w2w3-055": "take-off rectangle",
+  "w2w3-060": "take-off rectangle",
+  "w2w3-070": "take-off rectangle",
+  "w2w3-075": "take-off rectangle",
+  "w3-060": "take-off rectangle",
+  "w3-065": "take-off rectangle",
+  "x01-040": "take-off rectangle",
+  "x01c2-030": "take-off rectangle",
+  "x01c2-040": "take-off rectangle",
+  "x02-035": "take-off rectangle",
+  "x02-040": "take-off rectangle",
+  "x02-045": "take-off rectangle",
+  "x02-050": "take-off rectangle",
+  "x02-055": "take-off rectangle",
+  "x02-065": "take-off rectangle",
+  "x02x01-030": "take-off rectangle",
+  "x02x01-035": "take-off rectangle",
+  "x02x01-040": "take-off rectangle",
+  "x02x01-045": "take-off rectangle",
+  "x02x01-050": "take-off rectangle",
+  "x02x01-055": "take-off rectangle",
+  "x02x01-065": "take-off rectangle",
+  "x03-030": "take-off rectangle",
+  "x03-070": "take-off rectangle",
+  "x03-075": "take-off rectangle",
+  "x04-045": "take-off rectangle",
+  "x04-050": "take-off rectangle",
+  "x04-055": "take-off rectangle",
+  "x04-060": "take-off rectangle",
+  "x04-070": "take-off rectangle",
+  "x04x03-045": "take-off rectangle",
+  "x04x03-050": "take-off rectangle",
+  "x04x03-055": "take-off rectangle",
+  "x04x03-060": "take-off rectangle",
+  "x04x03-070": "take-off rectangle",
+  "x05-035": "take-off rectangle",
+  "x05-040": "take-off rectangle",
+  "x05-045": "take-off rectangle",
+  "x05-050": "take-off rectangle",
+  "x05-055": "take-off rectangle",
+  "x05-060": "take-off rectangle",
+  "x05-075": "take-off rectangle",
+  "x05-080": "take-off rectangle",
+  "x05-085": "take-off rectangle",
+  "x05-090": "take-off rectangle",
+  "x06-035": "take-off rectangle",
+  "x06-040": "take-off rectangle",
+  "x06-045": "take-off rectangle",
+  "x06-050": "take-off rectangle",
+  "x06-055": "take-off rectangle",
+  "x06-060": "take-off rectangle",
+  "x06-065": "take-off rectangle",
+  "x06-070": "take-off rectangle",
+  "x06-075": "take-off rectangle",
+  "x06x05-020": "take-off rectangle",
+  "x06x05-025": "take-off rectangle",
+  "x06x05-030": "take-off rectangle",
+  "x06x05-035": "take-off rectangle",
+  "x06x05-040": "take-off rectangle",
+  "x06x05-045": "take-off rectangle",
+  "x06x05-050": "take-off rectangle",
+  "x06x05-055": "take-off rectangle",
+  "x06x05-060": "take-off rectangle",
+  "x06x05-065": "take-off rectangle",
+  "x06x05-070": "take-off rectangle",
+  "x06x05-075": "take-off rectangle",
+  "x06x08-020": "take-off rectangle",
+  "x06x08-025": "take-off rectangle",
+  "x06x08-030": "take-off rectangle",
+  "x06x08-035": "take-off rectangle",
+  "x06x08-040": "take-off rectangle",
+  "x06x08-045": "take-off rectangle",
+  "x06x08-050": "take-off rectangle",
+  "x06x08-055": "take-off rectangle",
+  "x06x08-060": "take-off rectangle",
+  "x06x08-065": "take-off rectangle",
+  "x06x08-070": "take-off rectangle",
+  "x06x08-075": "take-off rectangle",
+  "x07-035": "take-off rectangle",
+  "x07-040": "take-off rectangle",
+  "x07-070": "take-off rectangle",
+  "x07e2-030": "take-off rectangle",
+  "x07e2-035": "take-off rectangle",
+  "x07e2-040": "take-off rectangle",
+  "x07e2-070": "take-off rectangle",
+  "x08-040": "take-off rectangle",
+  "x08-045": "take-off rectangle",
+  "x08-050": "take-off rectangle",
+  "x08-055": "take-off rectangle",
+  "x08-080": "take-off rectangle",
+  "x08-085": "take-off rectangle",
+  "x08-090": "take-off rectangle",
+  "x08x07-020": "take-off rectangle",
+  "x08x07-025": "take-off rectangle",
+  "x08x07-040": "take-off rectangle",
+  "x08x07-045": "take-off rectangle",
+  "x08x07-050": "take-off rectangle",
+  "x08x07-055": "take-off rectangle"
+ },
+ "episodes": [
+  {
+   "id": "b1b2-020",
+   "legs": [
+    "b1",
+    "b2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -88.01,
+    125.63
+   ],
+   "yaw_deg": -178.182,
+   "height_m": 45.0,
+   "points": [
+    [
+     -88.01,
+     125.63
+    ],
+    [
+     -108,
+     125
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 133.018,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the sea, then turn right and go straight along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-b1b2-020"
+  },
+  {
+   "id": "b1b2-025",
+   "legs": [
+    "b1",
+    "b2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -83.01,
+    125.79
+   ],
+   "yaw_deg": -178.182,
+   "height_m": 45.0,
+   "points": [
+    [
+     -83.01,
+     125.79
+    ],
+    [
+     -108,
+     125
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 138.018,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the sea, then turn right and go straight along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b1b2-025"
+  },
+  {
+   "id": "b1b2-030",
+   "legs": [
+    "b1",
+    "b2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -78.02,
+    125.95
+   ],
+   "yaw_deg": -178.182,
+   "height_m": 45.0,
+   "points": [
+    [
+     -78.02,
+     125.95
+    ],
+    [
+     -108,
+     125
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 143.018,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the sea, then turn right and go straight along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "validation",
+   "scenario": "town10hd-ep-b1b2-030"
+  },
+  {
+   "id": "b1b2-045",
+   "legs": [
+    "b1",
+    "b2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -63.02,
+    126.43
+   ],
+   "yaw_deg": -178.182,
+   "height_m": 45.0,
+   "points": [
+    [
+     -63.02,
+     126.43
+    ],
+    [
+     -108,
+     125
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 158.018,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the sea, then turn right and go straight along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b1b2-045"
+  },
+  {
+   "id": "b1b2-050",
+   "legs": [
+    "b1",
+    "b2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -58.03,
+    126.59
+   ],
+   "yaw_deg": -178.182,
+   "height_m": 45.0,
+   "points": [
+    [
+     -58.03,
+     126.59
+    ],
+    [
+     -108,
+     125
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 163.018,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the sea, then turn right and go straight along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-b1b2-050"
+  },
+  {
+   "id": "b1b2-055",
+   "legs": [
+    "b1",
+    "b2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -53.03,
+    126.75
+   ],
+   "yaw_deg": -178.182,
+   "height_m": 45.0,
+   "points": [
+    [
+     -53.03,
+     126.75
+    ],
+    [
+     -108,
+     125
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 168.018,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the sea, then turn right and go straight along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b1b2-055"
+  },
+  {
+   "id": "b2-045",
+   "legs": [
+    "b2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -109.2,
+    56.99
+   ],
+   "yaw_deg": -91.014,
+   "height_m": 45.0,
+   "points": [
+    [
+     -109.2,
+     56.99
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 45,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b2-045"
+  },
+  {
+   "id": "b2-050",
+   "legs": [
+    "b2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -109.12,
+    61.99
+   ],
+   "yaw_deg": -91.014,
+   "height_m": 45.0,
+   "points": [
+    [
+     -109.12,
+     61.99
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 50,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-b2-050"
+  },
+  {
+   "id": "b2-055",
+   "legs": [
+    "b2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -109.03,
+    66.99
+   ],
+   "yaw_deg": -91.014,
+   "height_m": 45.0,
+   "points": [
+    [
+     -109.03,
+     66.99
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 55,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b2-055"
+  },
+  {
+   "id": "b2-060",
+   "legs": [
+    "b2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -108.94,
+    71.99
+   ],
+   "yaw_deg": -91.014,
+   "height_m": 45.0,
+   "points": [
+    [
+     -108.94,
+     71.99
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 60,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-b2-060"
+  },
+  {
+   "id": "b2-065",
+   "legs": [
+    "b2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -108.85,
+    76.99
+   ],
+   "yaw_deg": -91.014,
+   "height_m": 45.0,
+   "points": [
+    [
+     -108.85,
+     76.99
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 65,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b2-065"
+  },
+  {
+   "id": "b2-070",
+   "legs": [
+    "b2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -108.76,
+    81.99
+   ],
+   "yaw_deg": -91.014,
+   "height_m": 45.0,
+   "points": [
+    [
+     -108.76,
+     81.99
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 70,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-b2-070"
+  },
+  {
+   "id": "b2-075",
+   "legs": [
+    "b2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -108.67,
+    86.99
+   ],
+   "yaw_deg": -91.014,
+   "height_m": 45.0,
+   "points": [
+    [
+     -108.67,
+     86.99
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 75,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b2-075"
+  },
+  {
+   "id": "b2-080",
+   "legs": [
+    "b2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -108.58,
+    91.99
+   ],
+   "yaw_deg": -91.014,
+   "height_m": 45.0,
+   "points": [
+    [
+     -108.58,
+     91.99
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 80,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-b2-080"
+  },
+  {
+   "id": "b2-085",
+   "legs": [
+    "b2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -108.5,
+    96.99
+   ],
+   "yaw_deg": -91.014,
+   "height_m": 45.0,
+   "points": [
+    [
+     -108.5,
+     96.99
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 85,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b2-085"
+  },
+  {
+   "id": "b2-090",
+   "legs": [
+    "b2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -108.41,
+    101.99
+   ],
+   "yaw_deg": -91.014,
+   "height_m": 45.0,
+   "points": [
+    [
+     -108.41,
+     101.99
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 90,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-b2-090"
+  },
+  {
+   "id": "b2-095",
+   "legs": [
+    "b2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -108.32,
+    106.99
+   ],
+   "yaw_deg": -91.014,
+   "height_m": 45.0,
+   "points": [
+    [
+     -108.32,
+     106.99
+    ],
+    [
+     -110,
+     12
+    ]
+   ],
+   "length_m": 95,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the beach road past the yellow building to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b2-095"
+  },
+  {
+   "id": "b2b3-025",
+   "legs": [
+    "b2",
+    "b3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -109.56,
+    37.0
+   ],
+   "yaw_deg": -91.014,
+   "height_m": 45.0,
+   "points": [
+    [
+     -109.56,
+     37.0
+    ],
+    [
+     -110,
+     12
+    ],
+    [
+     -5,
+     24
+    ]
+   ],
+   "length_m": 130.683,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   },
+   "instruction": "Proceed along the beach road past the yellow building to the grey building with four towers, then turn right and go straight along the tree-lined street to the brick building with a water tank on its roof.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b2b3-025"
+  },
+  {
+   "id": "b2b3-045",
+   "legs": [
+    "b2",
+    "b3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -109.2,
+    56.99
+   ],
+   "yaw_deg": -91.014,
+   "height_m": 45.0,
+   "points": [
+    [
+     -109.2,
+     56.99
+    ],
+    [
+     -110,
+     12
+    ],
+    [
+     -5,
+     24
+    ]
+   ],
+   "length_m": 150.683,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   },
+   "instruction": "Fly straight along the beach road past the yellow building to the grey building with four towers, then turn right and go straight along the tree-lined street to the brick building with a water tank on its roof.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b2b3-045"
+  },
+  {
+   "id": "b2b3-055",
+   "legs": [
+    "b2",
+    "b3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -109.03,
+    66.99
+   ],
+   "yaw_deg": -91.014,
+   "height_m": 45.0,
+   "points": [
+    [
+     -109.03,
+     66.99
+    ],
+    [
+     -110,
+     12
+    ],
+    [
+     -5,
+     24
+    ]
+   ],
+   "length_m": 160.683,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   },
+   "instruction": "Move forward along the beach road past the yellow building to the grey building with four towers, then turn right and go straight along the tree-lined street to the brick building with a water tank on its roof.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b2b3-055"
+  },
+  {
+   "id": "b3-030",
+   "legs": [
+    "b3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -34.81,
+    20.59
+   ],
+   "yaw_deg": 6.52,
+   "height_m": 45.0,
+   "points": [
+    [
+     -34.81,
+     20.59
+    ],
+    [
+     -5,
+     24
+    ]
+   ],
+   "length_m": 30,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the tree-lined street to the brick building with a water tank on its roof.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-b3-030"
+  },
+  {
+   "id": "b3-035",
+   "legs": [
+    "b3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -39.77,
+    20.03
+   ],
+   "yaw_deg": 6.52,
+   "height_m": 45.0,
+   "points": [
+    [
+     -39.77,
+     20.03
+    ],
+    [
+     -5,
+     24
+    ]
+   ],
+   "length_m": 35,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the tree-lined street to the brick building with a water tank on its roof.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b3-035"
+  },
+  {
+   "id": "b3-040",
+   "legs": [
+    "b3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -44.74,
+    19.46
+   ],
+   "yaw_deg": 6.52,
+   "height_m": 45.0,
+   "points": [
+    [
+     -44.74,
+     19.46
+    ],
+    [
+     -5,
+     24
+    ]
+   ],
+   "length_m": 40,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the tree-lined street to the brick building with a water tank on its roof.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-b3-040"
+  },
+  {
+   "id": "b3-045",
+   "legs": [
+    "b3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -49.71,
+    18.89
+   ],
+   "yaw_deg": 6.52,
+   "height_m": 45.0,
+   "points": [
+    [
+     -49.71,
+     18.89
+    ],
+    [
+     -5,
+     24
+    ]
+   ],
+   "length_m": 45,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the tree-lined street to the brick building with a water tank on its roof.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b3-045"
+  },
+  {
+   "id": "b3-050",
+   "legs": [
+    "b3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -54.68,
+    18.32
+   ],
+   "yaw_deg": 6.52,
+   "height_m": 45.0,
+   "points": [
+    [
+     -54.68,
+     18.32
+    ],
+    [
+     -5,
+     24
+    ]
+   ],
+   "length_m": 50,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the tree-lined street to the brick building with a water tank on its roof.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-b3-050"
+  },
+  {
+   "id": "b3-090",
+   "legs": [
+    "b3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -94.42,
+    13.78
+   ],
+   "yaw_deg": 6.52,
+   "height_m": 45.0,
+   "points": [
+    [
+     -94.42,
+     13.78
+    ],
+    [
+     -5,
+     24
+    ]
+   ],
+   "length_m": 90,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the tree-lined street to the brick building with a water tank on its roof.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-b3-090"
+  },
+  {
+   "id": "b3-095",
+   "legs": [
+    "b3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -99.39,
+    13.21
+   ],
+   "yaw_deg": 6.52,
+   "height_m": 45.0,
+   "points": [
+    [
+     -99.39,
+     13.21
+    ],
+    [
+     -5,
+     24
+    ]
+   ],
+   "length_m": 95,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the tree-lined street to the brick building with a water tank on its roof.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b3-095"
+  },
+  {
+   "id": "b3-100",
+   "legs": [
+    "b3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -104.35,
+    12.65
+   ],
+   "yaw_deg": 6.52,
+   "height_m": 45.0,
+   "points": [
+    [
+     -104.35,
+     12.65
+    ],
+    [
+     -5,
+     24
+    ]
+   ],
+   "length_m": 100,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the tree-lined street to the brick building with a water tank on its roof.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-b3-100"
+  },
+  {
+   "id": "b3-105",
+   "legs": [
+    "b3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -109.32,
+    12.08
+   ],
+   "yaw_deg": 6.52,
+   "height_m": 45.0,
+   "points": [
+    [
+     -109.32,
+     12.08
+    ],
+    [
+     -5,
+     24
+    ]
+   ],
+   "length_m": 105,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the tree-lined street to the brick building with a water tank on its roof.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-b3-105"
+  },
+  {
+   "id": "c2-040",
+   "legs": [
+    "c2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    108.07,
+    62.79
+   ],
+   "yaw_deg": 78.566,
+   "height_m": 45.0,
+   "points": [
+    [
+     108.07,
+     62.79
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 40,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the building with a red billboard on its roof.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-c2-040"
+  },
+  {
+   "id": "c2-070",
+   "legs": [
+    "c2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    102.12,
+    33.39
+   ],
+   "yaw_deg": 78.566,
+   "height_m": 45.0,
+   "points": [
+    [
+     102.12,
+     33.39
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 70,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the building with a red billboard on its roof.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-c2-070"
+  },
+  {
+   "id": "c2-075",
+   "legs": [
+    "c2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    101.13,
+    28.49
+   ],
+   "yaw_deg": 78.566,
+   "height_m": 45.0,
+   "points": [
+    [
+     101.13,
+     28.49
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 75,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the building with a red billboard on its roof.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-c2-075"
+  },
+  {
+   "id": "c2-080",
+   "legs": [
+    "c2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    100.14,
+    23.59
+   ],
+   "yaw_deg": 78.566,
+   "height_m": 45.0,
+   "points": [
+    [
+     100.14,
+     23.59
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 80,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the building with a red billboard on its roof.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-c2-080"
+  },
+  {
+   "id": "c2-085",
+   "legs": [
+    "c2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    99.15,
+    18.69
+   ],
+   "yaw_deg": 78.566,
+   "height_m": 45.0,
+   "points": [
+    [
+     99.15,
+     18.69
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 85,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the building with a red billboard on its roof.",
+   "ground_z_m": 0.002,
+   "split": "test",
+   "scenario": "town10hd-ep-c2-085"
+  },
+  {
+   "id": "c2-090",
+   "legs": [
+    "c2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    98.16,
+    13.79
+   ],
+   "yaw_deg": 78.566,
+   "height_m": 45.0,
+   "points": [
+    [
+     98.16,
+     13.79
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 90,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the building with a red billboard on its roof.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-c2-090"
+  },
+  {
+   "id": "c2c3-025",
+   "legs": [
+    "c2",
+    "c3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    111.04,
+    77.5
+   ],
+   "yaw_deg": 78.566,
+   "height_m": 45.0,
+   "points": [
+    [
+     111.04,
+     77.5
+    ],
+    [
+     116,
+     102
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 119.372,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the building with a red billboard on its roof, then turn right and go straight along the street to the covered pedestrian bridge.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-c2c3-025"
+  },
+  {
+   "id": "c2c3-030",
+   "legs": [
+    "c2",
+    "c3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    110.05,
+    72.6
+   ],
+   "yaw_deg": 78.566,
+   "height_m": 45.0,
+   "points": [
+    [
+     110.05,
+     72.6
+    ],
+    [
+     116,
+     102
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 124.372,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the building with a red billboard on its roof, then turn right and go straight along the street to the covered pedestrian bridge.",
+   "ground_z_m": -0.0,
+   "split": "validation",
+   "scenario": "town10hd-ep-c2c3-030"
+  },
+  {
+   "id": "c2c3-040",
+   "legs": [
+    "c2",
+    "c3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    108.07,
+    62.79
+   ],
+   "yaw_deg": 78.566,
+   "height_m": 45.0,
+   "points": [
+    [
+     108.07,
+     62.79
+    ],
+    [
+     116,
+     102
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 134.372,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the building with a red billboard on its roof, then turn right and go straight along the street to the covered pedestrian bridge.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-c2c3-040"
+  },
+  {
+   "id": "c2c3-070",
+   "legs": [
+    "c2",
+    "c3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    102.12,
+    33.39
+   ],
+   "yaw_deg": 78.566,
+   "height_m": 45.0,
+   "points": [
+    [
+     102.12,
+     33.39
+    ],
+    [
+     116,
+     102
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 164.372,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the building with a red billboard on its roof, then turn right and go straight along the street to the covered pedestrian bridge.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-c2c3-070"
+  },
+  {
+   "id": "c2c3-075",
+   "legs": [
+    "c2",
+    "c3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    101.13,
+    28.49
+   ],
+   "yaw_deg": 78.566,
+   "height_m": 45.0,
+   "points": [
+    [
+     101.13,
+     28.49
+    ],
+    [
+     116,
+     102
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 169.372,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the building with a red billboard on its roof, then turn right and go straight along the street to the covered pedestrian bridge.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-c2c3-075"
+  },
+  {
+   "id": "c3-030",
+   "legs": [
+    "c3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    53.93,
+    119.05
+   ],
+   "yaw_deg": 164.638,
+   "height_m": 45.0,
+   "points": [
+    [
+     53.93,
+     119.05
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 30,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street to the covered pedestrian bridge.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-c3-030"
+  },
+  {
+   "id": "c3-060",
+   "legs": [
+    "c3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    82.86,
+    111.11
+   ],
+   "yaw_deg": 164.638,
+   "height_m": 45.0,
+   "points": [
+    [
+     82.86,
+     111.11
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 60,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street to the covered pedestrian bridge.",
+   "ground_z_m": 0.152,
+   "split": "validation",
+   "scenario": "town10hd-ep-c3-060"
+  },
+  {
+   "id": "c3-065",
+   "legs": [
+    "c3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    87.68,
+    109.78
+   ],
+   "yaw_deg": 164.638,
+   "height_m": 45.0,
+   "points": [
+    [
+     87.68,
+     109.78
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 65,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street to the covered pedestrian bridge.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-c3-065"
+  },
+  {
+   "id": "c3-080",
+   "legs": [
+    "c3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    102.14,
+    105.81
+   ],
+   "yaw_deg": 164.638,
+   "height_m": 45.0,
+   "points": [
+    [
+     102.14,
+     105.81
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 80,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street to the covered pedestrian bridge.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-c3-080"
+  },
+  {
+   "id": "c3-085",
+   "legs": [
+    "c3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    106.96,
+    104.48
+   ],
+   "yaw_deg": 164.638,
+   "height_m": 45.0,
+   "points": [
+    [
+     106.96,
+     104.48
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 85,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street to the covered pedestrian bridge.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-c3-085"
+  },
+  {
+   "id": "c3s3-020",
+   "legs": [
+    "c3",
+    "s3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    44.29,
+    121.7
+   ],
+   "yaw_deg": 164.638,
+   "height_m": 45.0,
+   "points": [
+    [
+     44.29,
+     121.7
+    ],
+    [
+     25,
+     127
+    ],
+    [
+     -50,
+     90
+    ]
+   ],
+   "length_m": 103.63,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street to the covered pedestrian bridge, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.152,
+   "split": "validation",
+   "scenario": "town10hd-ep-c3s3-020"
+  },
+  {
+   "id": "c3s3-025",
+   "legs": [
+    "c3",
+    "s3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    49.11,
+    120.38
+   ],
+   "yaw_deg": 164.638,
+   "height_m": 45.0,
+   "points": [
+    [
+     49.11,
+     120.38
+    ],
+    [
+     25,
+     127
+    ],
+    [
+     -50,
+     90
+    ]
+   ],
+   "length_m": 108.63,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street to the covered pedestrian bridge, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-c3s3-025"
+  },
+  {
+   "id": "c3s3-030",
+   "legs": [
+    "c3",
+    "s3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    53.93,
+    119.05
+   ],
+   "yaw_deg": 164.638,
+   "height_m": 45.0,
+   "points": [
+    [
+     53.93,
+     119.05
+    ],
+    [
+     25,
+     127
+    ],
+    [
+     -50,
+     90
+    ]
+   ],
+   "length_m": 113.63,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street to the covered pedestrian bridge, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-c3s3-030"
+  },
+  {
+   "id": "c3s3-035",
+   "legs": [
+    "c3",
+    "s3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    58.75,
+    117.73
+   ],
+   "yaw_deg": 164.638,
+   "height_m": 45.0,
+   "points": [
+    [
+     58.75,
+     117.73
+    ],
+    [
+     25,
+     127
+    ],
+    [
+     -50,
+     90
+    ]
+   ],
+   "length_m": 118.63,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street to the covered pedestrian bridge, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-c3s3-035"
+  },
+  {
+   "id": "c3s3-060",
+   "legs": [
+    "c3",
+    "s3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    82.86,
+    111.11
+   ],
+   "yaw_deg": 164.638,
+   "height_m": 45.0,
+   "points": [
+    [
+     82.86,
+     111.11
+    ],
+    [
+     25,
+     127
+    ],
+    [
+     -50,
+     90
+    ]
+   ],
+   "length_m": 143.63,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street to the covered pedestrian bridge, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-c3s3-060"
+  },
+  {
+   "id": "c3s3-065",
+   "legs": [
+    "c3",
+    "s3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    87.68,
+    109.78
+   ],
+   "yaw_deg": 164.638,
+   "height_m": 45.0,
+   "points": [
+    [
+     87.68,
+     109.78
+    ],
+    [
+     25,
+     127
+    ],
+    [
+     -50,
+     90
+    ]
+   ],
+   "length_m": 148.63,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street to the covered pedestrian bridge, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-c3s3-065"
+  },
+  {
+   "id": "c3s3-080",
+   "legs": [
+    "c3",
+    "s3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    102.14,
+    105.81
+   ],
+   "yaw_deg": 164.638,
+   "height_m": 45.0,
+   "points": [
+    [
+     102.14,
+     105.81
+    ],
+    [
+     25,
+     127
+    ],
+    [
+     -50,
+     90
+    ]
+   ],
+   "length_m": 163.63,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street to the covered pedestrian bridge, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-c3s3-080"
+  },
+  {
+   "id": "c3s3-085",
+   "legs": [
+    "c3",
+    "s3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    106.96,
+    104.48
+   ],
+   "yaw_deg": 164.638,
+   "height_m": 45.0,
+   "points": [
+    [
+     106.96,
+     104.48
+    ],
+    [
+     25,
+     127
+    ],
+    [
+     -50,
+     90
+    ]
+   ],
+   "length_m": 168.63,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street to the covered pedestrian bridge, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-c3s3-085"
+  },
+  {
+   "id": "e1-030",
+   "legs": [
+    "e1"
+   ],
+   "grid": "train",
+   "start_xy": [
+    68.0,
+    13.34
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     68.0,
+     13.34
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 30,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street to the white classical building with columns.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-e1-030"
+  },
+  {
+   "id": "e1-045",
+   "legs": [
+    "e1"
+   ],
+   "grid": "test",
+   "start_xy": [
+    53.0,
+    13.51
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     53.0,
+     13.51
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 45,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street to the white classical building with columns.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-e1-045"
+  },
+  {
+   "id": "e1-050",
+   "legs": [
+    "e1"
+   ],
+   "grid": "train",
+   "start_xy": [
+    48.0,
+    13.57
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     48.0,
+     13.57
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 50,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street to the white classical building with columns.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-e1-050"
+  },
+  {
+   "id": "e1-060",
+   "legs": [
+    "e1"
+   ],
+   "grid": "train",
+   "start_xy": [
+    38.0,
+    13.68
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     38.0,
+     13.68
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 60,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street to the white classical building with columns.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-e1-060"
+  },
+  {
+   "id": "e1-065",
+   "legs": [
+    "e1"
+   ],
+   "grid": "test",
+   "start_xy": [
+    33.0,
+    13.74
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     33.0,
+     13.74
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 65,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street to the white classical building with columns.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-e1-065"
+  },
+  {
+   "id": "e1-080",
+   "legs": [
+    "e1"
+   ],
+   "grid": "train",
+   "start_xy": [
+    18.01,
+    13.91
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     18.01,
+     13.91
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 80,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street to the white classical building with columns.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-e1-080"
+  },
+  {
+   "id": "e1c2-025",
+   "legs": [
+    "e1",
+    "c2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    73.0,
+    13.28
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     73.0,
+     13.28
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 115.802,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   },
+   "instruction": "Fly straight along the street to the white classical building with columns, then turn right and go straight to the building with a red billboard on its roof.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-e1c2-025"
+  },
+  {
+   "id": "e1c2-045",
+   "legs": [
+    "e1",
+    "c2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    53.0,
+    13.51
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     53.0,
+     13.51
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 135.802,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   },
+   "instruction": "Proceed along the street to the white classical building with columns, then turn right and go straight to the building with a red billboard on its roof.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-e1c2-045"
+  },
+  {
+   "id": "e1c2-065",
+   "legs": [
+    "e1",
+    "c2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    33.0,
+    13.74
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     33.0,
+     13.74
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 155.802,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   },
+   "instruction": "Fly straight along the street to the white classical building with columns, then turn right and go straight to the building with a red billboard on its roof.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-e1c2-065"
+  },
+  {
+   "id": "e1e2-020",
+   "legs": [
+    "e1",
+    "e2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    78.0,
+    13.23
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     78.0,
+     13.23
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 61.437,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street to the white classical building with columns, then turn left and go straight to the round building.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-e1e2-020"
+  },
+  {
+   "id": "e1e2-025",
+   "legs": [
+    "e1",
+    "e2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    73.0,
+    13.28
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     73.0,
+     13.28
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 66.437,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street to the white classical building with columns, then turn left and go straight to the round building.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-e1e2-025"
+  },
+  {
+   "id": "e1e2-030",
+   "legs": [
+    "e1",
+    "e2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    68.0,
+    13.34
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     68.0,
+     13.34
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 71.437,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street to the white classical building with columns, then turn left and go straight to the round building.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-e1e2-030"
+  },
+  {
+   "id": "e1e2-045",
+   "legs": [
+    "e1",
+    "e2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    53.0,
+    13.51
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     53.0,
+     13.51
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 86.437,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street to the white classical building with columns, then turn left and go straight to the round building.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-e1e2-045"
+  },
+  {
+   "id": "e1e2-050",
+   "legs": [
+    "e1",
+    "e2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    48.0,
+    13.57
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     48.0,
+     13.57
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 91.437,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street to the white classical building with columns, then turn left and go straight to the round building.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-e1e2-050"
+  },
+  {
+   "id": "e1e2-060",
+   "legs": [
+    "e1",
+    "e2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    38.0,
+    13.68
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     38.0,
+     13.68
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 101.437,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street to the white classical building with columns, then turn left and go straight to the round building.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-e1e2-060"
+  },
+  {
+   "id": "e1e2-065",
+   "legs": [
+    "e1",
+    "e2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    33.0,
+    13.74
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     33.0,
+     13.74
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 106.437,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street to the white classical building with columns, then turn left and go straight to the round building.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-e1e2-065"
+  },
+  {
+   "id": "e1e2-080",
+   "legs": [
+    "e1",
+    "e2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    18.01,
+    13.91
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     18.01,
+     13.91
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 121.437,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street to the white classical building with columns, then turn left and go straight to the round building.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-e1e2-080"
+  },
+  {
+   "id": "e1e2-085",
+   "legs": [
+    "e1",
+    "e2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    13.01,
+    13.97
+   ],
+   "yaw_deg": -0.651,
+   "height_m": 45.0,
+   "points": [
+    [
+     13.01,
+     13.97
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 126.437,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street to the white classical building with columns, then turn left and go straight to the round building.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-e1e2-085"
+  },
+  {
+   "id": "e2-040",
+   "legs": [
+    "e2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    97.79,
+    11.58
+   ],
+   "yaw_deg": -98.326,
+   "height_m": 45.0,
+   "points": [
+    [
+     97.79,
+     11.58
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 40,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the round building.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-e2-040"
+  },
+  {
+   "id": "e2e3-020",
+   "legs": [
+    "e2",
+    "e3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    94.9,
+    -8.21
+   ],
+   "yaw_deg": -98.326,
+   "height_m": 45.0,
+   "points": [
+    [
+     94.9,
+     -8.21
+    ],
+    [
+     92,
+     -28
+    ],
+    [
+     150,
+     -62
+    ]
+   ],
+   "length_m": 87.231,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the round building, then turn right and go straight to the green park with a fountain.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-e2e3-020"
+  },
+  {
+   "id": "e2e3-025",
+   "legs": [
+    "e2",
+    "e3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    95.62,
+    -3.26
+   ],
+   "yaw_deg": -98.326,
+   "height_m": 45.0,
+   "points": [
+    [
+     95.62,
+     -3.26
+    ],
+    [
+     92,
+     -28
+    ],
+    [
+     150,
+     -62
+    ]
+   ],
+   "length_m": 92.231,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the round building, then turn right and go straight to the green park with a fountain.",
+   "ground_z_m": 0.154,
+   "split": "test",
+   "scenario": "town10hd-ep-e2e3-025"
+  },
+  {
+   "id": "e2e3-030",
+   "legs": [
+    "e2",
+    "e3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    96.34,
+    1.68
+   ],
+   "yaw_deg": -98.326,
+   "height_m": 45.0,
+   "points": [
+    [
+     96.34,
+     1.68
+    ],
+    [
+     92,
+     -28
+    ],
+    [
+     150,
+     -62
+    ]
+   ],
+   "length_m": 97.231,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the round building, then turn right and go straight to the green park with a fountain.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-e2e3-030"
+  },
+  {
+   "id": "e2e3-040",
+   "legs": [
+    "e2",
+    "e3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    97.79,
+    11.58
+   ],
+   "yaw_deg": -98.326,
+   "height_m": 45.0,
+   "points": [
+    [
+     97.79,
+     11.58
+    ],
+    [
+     92,
+     -28
+    ],
+    [
+     150,
+     -62
+    ]
+   ],
+   "length_m": 107.231,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the round building, then turn right and go straight to the green park with a fountain.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-e2e3-040"
+  },
+  {
+   "id": "e3-045",
+   "legs": [
+    "e3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    111.18,
+    -39.24
+   ],
+   "yaw_deg": -30.379,
+   "height_m": 45.0,
+   "points": [
+    [
+     111.18,
+     -39.24
+    ],
+    [
+     150,
+     -62
+    ]
+   ],
+   "length_m": 45,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the green park with a fountain.",
+   "ground_z_m": 0.003,
+   "split": "test",
+   "scenario": "town10hd-ep-e3-045"
+  },
+  {
+   "id": "e3-050",
+   "legs": [
+    "e3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    106.87,
+    -36.71
+   ],
+   "yaw_deg": -30.379,
+   "height_m": 45.0,
+   "points": [
+    [
+     106.87,
+     -36.71
+    ],
+    [
+     150,
+     -62
+    ]
+   ],
+   "length_m": 50,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the green park with a fountain.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-e3-050"
+  },
+  {
+   "id": "e3-055",
+   "legs": [
+    "e3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    102.55,
+    -34.19
+   ],
+   "yaw_deg": -30.379,
+   "height_m": 45.0,
+   "points": [
+    [
+     102.55,
+     -34.19
+    ],
+    [
+     150,
+     -62
+    ]
+   ],
+   "length_m": 55,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the green park with a fountain.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-e3-055"
+  },
+  {
+   "id": "e3-060",
+   "legs": [
+    "e3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    98.24,
+    -31.66
+   ],
+   "yaw_deg": -30.379,
+   "height_m": 45.0,
+   "points": [
+    [
+     98.24,
+     -31.66
+    ],
+    [
+     150,
+     -62
+    ]
+   ],
+   "length_m": 60,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the green park with a fountain.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-e3-060"
+  },
+  {
+   "id": "e3-065",
+   "legs": [
+    "e3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    93.92,
+    -29.13
+   ],
+   "yaw_deg": -30.379,
+   "height_m": 45.0,
+   "points": [
+    [
+     93.92,
+     -29.13
+    ],
+    [
+     150,
+     -62
+    ]
+   ],
+   "length_m": 65,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the green park with a fountain.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-e3-065"
+  },
+  {
+   "id": "n2n3-025",
+   "legs": [
+    "n2",
+    "n3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -20.0,
+    -58.0
+   ],
+   "yaw_deg": 180.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -20.0,
+     -58.0
+    ],
+    [
+     -45,
+     -58
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 62.696,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street below the skyscrapers, then slightly turn right and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-n2n3-025"
+  },
+  {
+   "id": "n2n3-030",
+   "legs": [
+    "n2",
+    "n3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -15.0,
+    -58.0
+   ],
+   "yaw_deg": 180.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -15.0,
+     -58.0
+    ],
+    [
+     -45,
+     -58
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 67.696,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street below the skyscrapers, then slightly turn right and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-n2n3-030"
+  },
+  {
+   "id": "n2n3-045",
+   "legs": [
+    "n2",
+    "n3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    0.0,
+    -58.0
+   ],
+   "yaw_deg": 180.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     0.0,
+     -58.0
+    ],
+    [
+     -45,
+     -58
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 82.696,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street below the skyscrapers, then slightly turn right and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-n2n3-045"
+  },
+  {
+   "id": "n2n3-065",
+   "legs": [
+    "n2",
+    "n3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    20.0,
+    -58.0
+   ],
+   "yaw_deg": 180.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     20.0,
+     -58.0
+    ],
+    [
+     -45,
+     -58
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 102.696,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street below the skyscrapers, then slightly turn right and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-n2n3-065"
+  },
+  {
+   "id": "n2n3-070",
+   "legs": [
+    "n2",
+    "n3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    25.0,
+    -58.0
+   ],
+   "yaw_deg": 180.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     25.0,
+     -58.0
+    ],
+    [
+     -45,
+     -58
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 107.696,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street below the skyscrapers, then slightly turn right and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-n2n3-070"
+  },
+  {
+   "id": "n2n3-085",
+   "legs": [
+    "n2",
+    "n3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    40.0,
+    -58.0
+   ],
+   "yaw_deg": 180.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     40.0,
+     -58.0
+    ],
+    [
+     -45,
+     -58
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 122.696,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street below the skyscrapers, then slightly turn right and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-n2n3-085"
+  },
+  {
+   "id": "n2n3-090",
+   "legs": [
+    "n2",
+    "n3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    45.0,
+    -58.0
+   ],
+   "yaw_deg": 180.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     45.0,
+     -58.0
+    ],
+    [
+     -45,
+     -58
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 127.696,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street below the skyscrapers, then slightly turn right and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-n2n3-090"
+  },
+  {
+   "id": "n2n3-095",
+   "legs": [
+    "n2",
+    "n3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    50.0,
+    -58.0
+   ],
+   "yaw_deg": 180.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     50.0,
+     -58.0
+    ],
+    [
+     -45,
+     -58
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 132.696,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street below the skyscrapers, then slightly turn right and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-n2n3-095"
+  },
+  {
+   "id": "n2n3-100",
+   "legs": [
+    "n2",
+    "n3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    55.0,
+    -58.0
+   ],
+   "yaw_deg": 180.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     55.0,
+     -58.0
+    ],
+    [
+     -45,
+     -58
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 137.696,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street below the skyscrapers, then slightly turn right and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-n2n3-100"
+  },
+  {
+   "id": "n2n3-105",
+   "legs": [
+    "n2",
+    "n3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    60.0,
+    -58.0
+   ],
+   "yaw_deg": 180.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     60.0,
+     -58.0
+    ],
+    [
+     -45,
+     -58
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 142.696,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street below the skyscrapers, then slightly turn right and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-n2n3-105"
+  },
+  {
+   "id": "n2n3-110",
+   "legs": [
+    "n2",
+    "n3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    65.0,
+    -58.0
+   ],
+   "yaw_deg": 180.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     65.0,
+     -58.0
+    ],
+    [
+     -45,
+     -58
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 147.696,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street below the skyscrapers, then slightly turn right and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-n2n3-110"
+  },
+  {
+   "id": "n2n3-115",
+   "legs": [
+    "n2",
+    "n3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    70.0,
+    -58.0
+   ],
+   "yaw_deg": 180.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     70.0,
+     -58.0
+    ],
+    [
+     -45,
+     -58
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 152.696,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street below the skyscrapers, then slightly turn right and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-n2n3-115"
+  },
+  {
+   "id": "n2n3-120",
+   "legs": [
+    "n2",
+    "n3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    75.0,
+    -58.0
+   ],
+   "yaw_deg": 180.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     75.0,
+     -58.0
+    ],
+    [
+     -45,
+     -58
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 157.696,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street below the skyscrapers, then slightly turn right and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-n2n3-120"
+  },
+  {
+   "id": "n2n3-125",
+   "legs": [
+    "n2",
+    "n3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    80.0,
+    -58.0
+   ],
+   "yaw_deg": 180.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     80.0,
+     -58.0
+    ],
+    [
+     -45,
+     -58
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 162.696,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street below the skyscrapers, then slightly turn right and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-n2n3-125"
+  },
+  {
+   "id": "n2n3-130",
+   "legs": [
+    "n2",
+    "n3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    85.0,
+    -58.0
+   ],
+   "yaw_deg": 180.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     85.0,
+     -58.0
+    ],
+    [
+     -45,
+     -58
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 167.696,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street below the skyscrapers, then slightly turn right and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-n2n3-130"
+  },
+  {
+   "id": "n3-035",
+   "legs": [
+    "n3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -47.5,
+    -59.0
+   ],
+   "yaw_deg": -158.199,
+   "height_m": 45.0,
+   "points": [
+    [
+     -47.5,
+     -59.0
+    ],
+    [
+     -80,
+     -72
+    ]
+   ],
+   "length_m": 35,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-n3-035"
+  },
+  {
+   "id": "s1-030",
+   "legs": [
+    "s1"
+   ],
+   "grid": "train",
+   "start_xy": [
+    109.17,
+    70.24
+   ],
+   "yaw_deg": 82.674,
+   "height_m": 45.0,
+   "points": [
+    [
+     109.17,
+     70.24
+    ],
+    [
+     113,
+     100
+    ]
+   ],
+   "length_m": 30,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the building with a red billboard on its roof.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-s1-030"
+  },
+  {
+   "id": "s1-040",
+   "legs": [
+    "s1"
+   ],
+   "grid": "train",
+   "start_xy": [
+    107.9,
+    60.33
+   ],
+   "yaw_deg": 82.674,
+   "height_m": 45.0,
+   "points": [
+    [
+     107.9,
+     60.33
+    ],
+    [
+     113,
+     100
+    ]
+   ],
+   "length_m": 40,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the building with a red billboard on its roof.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-s1-040"
+  },
+  {
+   "id": "s1-070",
+   "legs": [
+    "s1"
+   ],
+   "grid": "train",
+   "start_xy": [
+    104.07,
+    30.57
+   ],
+   "yaw_deg": 82.674,
+   "height_m": 45.0,
+   "points": [
+    [
+     104.07,
+     30.57
+    ],
+    [
+     113,
+     100
+    ]
+   ],
+   "length_m": 70,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the building with a red billboard on its roof.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-s1-070"
+  },
+  {
+   "id": "s1s2-065",
+   "legs": [
+    "s1",
+    "s2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    104.71,
+    35.53
+   ],
+   "yaw_deg": 82.674,
+   "height_m": 45.0,
+   "points": [
+    [
+     104.71,
+     35.53
+    ],
+    [
+     113,
+     100
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 157.049,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   },
+   "instruction": "Fly straight to the building with a red billboard on its roof, then turn right and go straight along the street to the covered pedestrian bridge.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-s1s2-065"
+  },
+  {
+   "id": "s2-060",
+   "legs": [
+    "s2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    82.36,
+    109.4
+   ],
+   "yaw_deg": 162.943,
+   "height_m": 45.0,
+   "points": [
+    [
+     82.36,
+     109.4
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 60,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street to the covered pedestrian bridge.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-s2-060"
+  },
+  {
+   "id": "s2-065",
+   "legs": [
+    "s2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    87.14,
+    107.93
+   ],
+   "yaw_deg": 162.943,
+   "height_m": 45.0,
+   "points": [
+    [
+     87.14,
+     107.93
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 65,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street to the covered pedestrian bridge.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-s2-065"
+  },
+  {
+   "id": "s2-080",
+   "legs": [
+    "s2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    101.48,
+    103.53
+   ],
+   "yaw_deg": 162.943,
+   "height_m": 45.0,
+   "points": [
+    [
+     101.48,
+     103.53
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 80,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward along the street to the covered pedestrian bridge.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-s2-080"
+  },
+  {
+   "id": "s2-085",
+   "legs": [
+    "s2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    106.26,
+    102.07
+   ],
+   "yaw_deg": 162.943,
+   "height_m": 45.0,
+   "points": [
+    [
+     106.26,
+     102.07
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 85,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street to the covered pedestrian bridge.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-s2-085"
+  },
+  {
+   "id": "s2s3-020",
+   "legs": [
+    "s2",
+    "s3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    44.12,
+    121.13
+   ],
+   "yaw_deg": 162.943,
+   "height_m": 45.0,
+   "points": [
+    [
+     44.12,
+     121.13
+    ],
+    [
+     25,
+     127
+    ],
+    [
+     -50,
+     90
+    ]
+   ],
+   "length_m": 103.63,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street to the covered pedestrian bridge, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-s2s3-020"
+  },
+  {
+   "id": "s2s3-025",
+   "legs": [
+    "s2",
+    "s3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    48.9,
+    119.67
+   ],
+   "yaw_deg": 162.943,
+   "height_m": 45.0,
+   "points": [
+    [
+     48.9,
+     119.67
+    ],
+    [
+     25,
+     127
+    ],
+    [
+     -50,
+     90
+    ]
+   ],
+   "length_m": 108.63,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street to the covered pedestrian bridge, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-s2s3-025"
+  },
+  {
+   "id": "s2s3-030",
+   "legs": [
+    "s2",
+    "s3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    53.68,
+    118.2
+   ],
+   "yaw_deg": 162.943,
+   "height_m": 45.0,
+   "points": [
+    [
+     53.68,
+     118.2
+    ],
+    [
+     25,
+     127
+    ],
+    [
+     -50,
+     90
+    ]
+   ],
+   "length_m": 113.63,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street to the covered pedestrian bridge, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-s2s3-030"
+  },
+  {
+   "id": "s2s3-060",
+   "legs": [
+    "s2",
+    "s3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    82.36,
+    109.4
+   ],
+   "yaw_deg": 162.943,
+   "height_m": 45.0,
+   "points": [
+    [
+     82.36,
+     109.4
+    ],
+    [
+     25,
+     127
+    ],
+    [
+     -50,
+     90
+    ]
+   ],
+   "length_m": 143.63,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Proceed along the street to the covered pedestrian bridge, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-s2s3-060"
+  },
+  {
+   "id": "s2s3-065",
+   "legs": [
+    "s2",
+    "s3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    87.14,
+    107.93
+   ],
+   "yaw_deg": 162.943,
+   "height_m": 45.0,
+   "points": [
+    [
+     87.14,
+     107.93
+    ],
+    [
+     25,
+     127
+    ],
+    [
+     -50,
+     90
+    ]
+   ],
+   "length_m": 148.63,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street to the covered pedestrian bridge, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-s2s3-065"
+  },
+  {
+   "id": "s2s3-080",
+   "legs": [
+    "s2",
+    "s3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    101.48,
+    103.53
+   ],
+   "yaw_deg": 162.943,
+   "height_m": 45.0,
+   "points": [
+    [
+     101.48,
+     103.53
+    ],
+    [
+     25,
+     127
+    ],
+    [
+     -50,
+     90
+    ]
+   ],
+   "length_m": 163.63,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street to the covered pedestrian bridge, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-s2s3-080"
+  },
+  {
+   "id": "s2s3-085",
+   "legs": [
+    "s2",
+    "s3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    106.26,
+    102.07
+   ],
+   "yaw_deg": 162.943,
+   "height_m": 45.0,
+   "points": [
+    [
+     106.26,
+     102.07
+    ],
+    [
+     25,
+     127
+    ],
+    [
+     -50,
+     90
+    ]
+   ],
+   "length_m": 168.63,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Fly straight along the street to the covered pedestrian bridge, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-s2s3-085"
+  },
+  {
+   "id": "w1-040",
+   "legs": [
+    "w1"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -2.05,
+    68.05
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     -2.05,
+     68.05
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 40,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward toward the yellow building near the beach.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-w1-040"
+  },
+  {
+   "id": "w1-045",
+   "legs": [
+    "w1"
+   ],
+   "grid": "test",
+   "start_xy": [
+    2.95,
+    67.81
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     2.95,
+     67.81
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 45,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the yellow building near the beach.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w1-045"
+  },
+  {
+   "id": "w1-050",
+   "legs": [
+    "w1"
+   ],
+   "grid": "train",
+   "start_xy": [
+    7.94,
+    67.56
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     7.94,
+     67.56
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 50,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the yellow building near the beach.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-w1-050"
+  },
+  {
+   "id": "w1-055",
+   "legs": [
+    "w1"
+   ],
+   "grid": "test",
+   "start_xy": [
+    12.93,
+    67.32
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     12.93,
+     67.32
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 55,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed toward the yellow building near the beach.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w1-055"
+  },
+  {
+   "id": "w1-060",
+   "legs": [
+    "w1"
+   ],
+   "grid": "train",
+   "start_xy": [
+    17.93,
+    67.08
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     17.93,
+     67.08
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 60,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the yellow building near the beach.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-w1-060"
+  },
+  {
+   "id": "w1-065",
+   "legs": [
+    "w1"
+   ],
+   "grid": "test",
+   "start_xy": [
+    22.92,
+    66.83
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     22.92,
+     66.83
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 65,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed toward the yellow building near the beach.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w1-065"
+  },
+  {
+   "id": "w1-075",
+   "legs": [
+    "w1"
+   ],
+   "grid": "test",
+   "start_xy": [
+    32.91,
+    66.35
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     32.91,
+     66.35
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 75,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the yellow building near the beach.",
+   "ground_z_m": 0.64,
+   "split": "test",
+   "scenario": "town10hd-ep-w1-075"
+  },
+  {
+   "id": "w1-080",
+   "legs": [
+    "w1"
+   ],
+   "grid": "train",
+   "start_xy": [
+    37.9,
+    66.1
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     37.9,
+     66.1
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 80,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward toward the yellow building near the beach.",
+   "ground_z_m": 0.64,
+   "split": "train",
+   "scenario": "town10hd-ep-w1-080"
+  },
+  {
+   "id": "w1w2-020",
+   "legs": [
+    "w1",
+    "w2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -22.02,
+    69.03
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     -22.02,
+     69.03
+    ],
+    [
+     -42,
+     70
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 98.0,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Move forward toward the yellow building near the beach, then turn right and go straight to the grey building with four towers.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-w1w2-020"
+  },
+  {
+   "id": "w1w2-025",
+   "legs": [
+    "w1",
+    "w2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -17.03,
+    68.78
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     -17.03,
+     68.78
+    ],
+    [
+     -42,
+     70
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 103.0,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the yellow building near the beach, then turn right and go straight to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w1w2-025"
+  },
+  {
+   "id": "w1w2-030",
+   "legs": [
+    "w1",
+    "w2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -12.04,
+    68.54
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     -12.04,
+     68.54
+    ],
+    [
+     -42,
+     70
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 108.0,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Move forward toward the yellow building near the beach, then turn right and go straight to the grey building with four towers.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-w1w2-030"
+  },
+  {
+   "id": "w1w2-035",
+   "legs": [
+    "w1",
+    "w2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -7.04,
+    68.29
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     -7.04,
+     68.29
+    ],
+    [
+     -42,
+     70
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 113.0,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Move forward toward the yellow building near the beach, then turn right and go straight to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w1w2-035"
+  },
+  {
+   "id": "w1w2-040",
+   "legs": [
+    "w1",
+    "w2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -2.05,
+    68.05
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     -2.05,
+     68.05
+    ],
+    [
+     -42,
+     70
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 118.0,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the yellow building near the beach, then turn right and go straight to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-w1w2-040"
+  },
+  {
+   "id": "w1w2-045",
+   "legs": [
+    "w1",
+    "w2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    2.95,
+    67.81
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     2.95,
+     67.81
+    ],
+    [
+     -42,
+     70
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 123.0,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Move forward toward the yellow building near the beach, then turn right and go straight to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w1w2-045"
+  },
+  {
+   "id": "w1w2-050",
+   "legs": [
+    "w1",
+    "w2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    7.94,
+    67.56
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     7.94,
+     67.56
+    ],
+    [
+     -42,
+     70
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 128.0,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the yellow building near the beach, then turn right and go straight to the grey building with four towers.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-w1w2-050"
+  },
+  {
+   "id": "w1w2-055",
+   "legs": [
+    "w1",
+    "w2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    12.93,
+    67.32
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     12.93,
+     67.32
+    ],
+    [
+     -42,
+     70
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 133.0,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Proceed toward the yellow building near the beach, then turn right and go straight to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w1w2-055"
+  },
+  {
+   "id": "w1w2-060",
+   "legs": [
+    "w1",
+    "w2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    17.93,
+    67.08
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     17.93,
+     67.08
+    ],
+    [
+     -42,
+     70
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 138.0,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Proceed toward the yellow building near the beach, then turn right and go straight to the grey building with four towers.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-w1w2-060"
+  },
+  {
+   "id": "w1w2-065",
+   "legs": [
+    "w1",
+    "w2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    22.92,
+    66.83
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     22.92,
+     66.83
+    ],
+    [
+     -42,
+     70
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 143.0,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the yellow building near the beach, then turn right and go straight to the grey building with four towers.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w1w2-065"
+  },
+  {
+   "id": "w1w2-075",
+   "legs": [
+    "w1",
+    "w2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    32.91,
+    66.35
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     32.91,
+     66.35
+    ],
+    [
+     -42,
+     70
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 153.0,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the yellow building near the beach, then turn right and go straight to the grey building with four towers.",
+   "ground_z_m": 0.64,
+   "split": "test",
+   "scenario": "town10hd-ep-w1w2-075"
+  },
+  {
+   "id": "w1w2-080",
+   "legs": [
+    "w1",
+    "w2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    37.9,
+    66.1
+   ],
+   "yaw_deg": 177.207,
+   "height_m": 45.0,
+   "points": [
+    [
+     37.9,
+     66.1
+    ],
+    [
+     -42,
+     70
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 158.0,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight toward the yellow building near the beach, then turn right and go straight to the grey building with four towers.",
+   "ground_z_m": 0.64,
+   "split": "train",
+   "scenario": "town10hd-ep-w1w2-080"
+  },
+  {
+   "id": "w2-030",
+   "legs": [
+    "w2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -42.0,
+    22.0
+   ],
+   "yaw_deg": -90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     22.0
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 30,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the grey building with four towers.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-w2-030"
+  },
+  {
+   "id": "w2-040",
+   "legs": [
+    "w2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -42.0,
+    32.0
+   ],
+   "yaw_deg": -90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     32.0
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 40,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-w2-040"
+  },
+  {
+   "id": "w2-045",
+   "legs": [
+    "w2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -42.0,
+    37.0
+   ],
+   "yaw_deg": -90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     37.0
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 45,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w2-045"
+  },
+  {
+   "id": "w2-065",
+   "legs": [
+    "w2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -42.0,
+    57.0
+   ],
+   "yaw_deg": -90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     57.0
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 65,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the grey building with four towers.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w2-065"
+  },
+  {
+   "id": "w2w3-020",
+   "legs": [
+    "w2",
+    "w3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -42.0,
+    12.0
+   ],
+   "yaw_deg": -90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     12.0
+    ],
+    [
+     -42,
+     -8
+    ],
+    [
+     -78,
+     -70
+    ]
+   ],
+   "length_m": 91.694,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the grey building with four towers, then slightly turn left and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-w2w3-020"
+  },
+  {
+   "id": "w2w3-025",
+   "legs": [
+    "w2",
+    "w3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -42.0,
+    17.0
+   ],
+   "yaw_deg": -90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     17.0
+    ],
+    [
+     -42,
+     -8
+    ],
+    [
+     -78,
+     -70
+    ]
+   ],
+   "length_m": 96.694,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the grey building with four towers, then slightly turn left and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w2w3-025"
+  },
+  {
+   "id": "w2w3-030",
+   "legs": [
+    "w2",
+    "w3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -42.0,
+    22.0
+   ],
+   "yaw_deg": -90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     22.0
+    ],
+    [
+     -42,
+     -8
+    ],
+    [
+     -78,
+     -70
+    ]
+   ],
+   "length_m": 101.694,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the grey building with four towers, then slightly turn left and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-w2w3-030"
+  },
+  {
+   "id": "w2w3-035",
+   "legs": [
+    "w2",
+    "w3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -42.0,
+    27.0
+   ],
+   "yaw_deg": -90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     27.0
+    ],
+    [
+     -42,
+     -8
+    ],
+    [
+     -78,
+     -70
+    ]
+   ],
+   "length_m": 106.694,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the grey building with four towers, then slightly turn left and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w2w3-035"
+  },
+  {
+   "id": "w2w3-040",
+   "legs": [
+    "w2",
+    "w3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -42.0,
+    32.0
+   ],
+   "yaw_deg": -90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     32.0
+    ],
+    [
+     -42,
+     -8
+    ],
+    [
+     -78,
+     -70
+    ]
+   ],
+   "length_m": 111.694,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the grey building with four towers, then slightly turn left and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-w2w3-040"
+  },
+  {
+   "id": "w2w3-045",
+   "legs": [
+    "w2",
+    "w3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -42.0,
+    37.0
+   ],
+   "yaw_deg": -90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     37.0
+    ],
+    [
+     -42,
+     -8
+    ],
+    [
+     -78,
+     -70
+    ]
+   ],
+   "length_m": 116.694,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the grey building with four towers, then slightly turn left and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w2w3-045"
+  },
+  {
+   "id": "w2w3-065",
+   "legs": [
+    "w2",
+    "w3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -42.0,
+    57.0
+   ],
+   "yaw_deg": -90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     57.0
+    ],
+    [
+     -42,
+     -8
+    ],
+    [
+     -78,
+     -70
+    ]
+   ],
+   "length_m": 136.694,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the grey building with four towers, then slightly turn left and go straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w2w3-065"
+  },
+  {
+   "id": "w3-035",
+   "legs": [
+    "w3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -60.43,
+    -39.73
+   ],
+   "yaw_deg": -120.141,
+   "height_m": 45.0,
+   "points": [
+    [
+     -60.43,
+     -39.73
+    ],
+    [
+     -78,
+     -70
+    ]
+   ],
+   "length_m": 35,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-w3-035"
+  },
+  {
+   "id": "w3-040",
+   "legs": [
+    "w3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -57.91,
+    -35.41
+   ],
+   "yaw_deg": -120.141,
+   "height_m": 45.0,
+   "points": [
+    [
+     -57.91,
+     -35.41
+    ],
+    [
+     -78,
+     -70
+    ]
+   ],
+   "length_m": 40,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-w3-040"
+  },
+  {
+   "id": "w3-045",
+   "legs": [
+    "w3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -55.4,
+    -31.08
+   ],
+   "yaw_deg": -120.141,
+   "height_m": 45.0,
+   "points": [
+    [
+     -55.4,
+     -31.08
+    ],
+    [
+     -78,
+     -70
+    ]
+   ],
+   "length_m": 45,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w3-045"
+  },
+  {
+   "id": "w3-050",
+   "legs": [
+    "w3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -52.89,
+    -26.76
+   ],
+   "yaw_deg": -120.141,
+   "height_m": 45.0,
+   "points": [
+    [
+     -52.89,
+     -26.76
+    ],
+    [
+     -78,
+     -70
+    ]
+   ],
+   "length_m": 50,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-w3-050"
+  },
+  {
+   "id": "w3-055",
+   "legs": [
+    "w3"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -50.38,
+    -22.44
+   ],
+   "yaw_deg": -120.141,
+   "height_m": 45.0,
+   "points": [
+    [
+     -50.38,
+     -22.44
+    ],
+    [
+     -78,
+     -70
+    ]
+   ],
+   "length_m": 55,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-w3-055"
+  },
+  {
+   "id": "w3-070",
+   "legs": [
+    "w3"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -42.85,
+    -9.46
+   ],
+   "yaw_deg": -120.141,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.85,
+     -9.46
+    ],
+    [
+     -78,
+     -70
+    ]
+   ],
+   "length_m": 70,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the tall building with a white diamond lattice facade.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-w3-070"
+  },
+  {
+   "id": "x01-035",
+   "legs": [
+    "x01"
+   ],
+   "grid": "test",
+   "start_xy": [
+    92.93,
+    -21.63
+   ],
+   "yaw_deg": 81.674,
+   "height_m": 45.0,
+   "points": [
+    [
+     92.93,
+     -21.63
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 35,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the white classical building with columns.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-x01-035"
+  },
+  {
+   "id": "x01c2-025",
+   "legs": [
+    "x01",
+    "c2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    94.38,
+    -11.74
+   ],
+   "yaw_deg": 81.674,
+   "height_m": 45.0,
+   "points": [
+    [
+     94.38,
+     -11.74
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 115.802,
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "yes"
+   },
+   "instruction": "Fly straight to the white classical building with columns, then continue straight to the building with a red billboard on its roof.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-x01c2-025"
+  },
+  {
+   "id": "x01c2-035",
+   "legs": [
+    "x01",
+    "c2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    92.93,
+    -21.63
+   ],
+   "yaw_deg": 81.674,
+   "height_m": 45.0,
+   "points": [
+    [
+     92.93,
+     -21.63
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 125.802,
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "yes"
+   },
+   "instruction": "Proceed to the white classical building with columns, then continue straight to the building with a red billboard on its roof.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-x01c2-035"
+  },
+  {
+   "id": "x02-060",
+   "legs": [
+    "x02"
+   ],
+   "grid": "train",
+   "start_xy": [
+    143.76,
+    -58.34
+   ],
+   "yaw_deg": 149.621,
+   "height_m": 45.0,
+   "points": [
+    [
+     143.76,
+     -58.34
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 60,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the round building.",
+   "ground_z_m": 0.074,
+   "split": "train",
+   "scenario": "town10hd-ep-x02-060"
+  },
+  {
+   "id": "x02x01-020",
+   "legs": [
+    "x02",
+    "x01"
+   ],
+   "grid": "train",
+   "start_xy": [
+    109.25,
+    -38.11
+   ],
+   "yaw_deg": 149.621,
+   "height_m": 45.0,
+   "points": [
+    [
+     109.25,
+     -38.11
+    ],
+    [
+     92,
+     -28
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 61.437,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the round building, then turn left and go straight to the white classical building with columns.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-x02x01-020"
+  },
+  {
+   "id": "x02x01-025",
+   "legs": [
+    "x02",
+    "x01"
+   ],
+   "grid": "test",
+   "start_xy": [
+    113.57,
+    -40.64
+   ],
+   "yaw_deg": 149.621,
+   "height_m": 45.0,
+   "points": [
+    [
+     113.57,
+     -40.64
+    ],
+    [
+     92,
+     -28
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 66.437,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the round building, then turn left and go straight to the white classical building with columns.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-x02x01-025"
+  },
+  {
+   "id": "x02x01-060",
+   "legs": [
+    "x02",
+    "x01"
+   ],
+   "grid": "train",
+   "start_xy": [
+    143.76,
+    -58.34
+   ],
+   "yaw_deg": 149.621,
+   "height_m": 45.0,
+   "points": [
+    [
+     143.76,
+     -58.34
+    ],
+    [
+     92,
+     -28
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 101.437,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the round building, then turn left and go straight to the white classical building with columns.",
+   "ground_z_m": 0.074,
+   "split": "train",
+   "scenario": "town10hd-ep-x02x01-060"
+  },
+  {
+   "id": "x03-035",
+   "legs": [
+    "x03"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -42.0,
+    35.0
+   ],
+   "yaw_deg": 90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     35.0
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 35,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the yellow building near the beach.",
+   "ground_z_m": -0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-x03-035"
+  },
+  {
+   "id": "x03-040",
+   "legs": [
+    "x03"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -42.0,
+    30.0
+   ],
+   "yaw_deg": 90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     30.0
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 40,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the yellow building near the beach.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-x03-040"
+  },
+  {
+   "id": "x03-045",
+   "legs": [
+    "x03"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -42.0,
+    25.0
+   ],
+   "yaw_deg": 90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     25.0
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 45,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the yellow building near the beach.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-x03-045"
+  },
+  {
+   "id": "x03-050",
+   "legs": [
+    "x03"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -42.0,
+    20.0
+   ],
+   "yaw_deg": 90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     20.0
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 50,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the yellow building near the beach.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-x03-050"
+  },
+  {
+   "id": "x03-055",
+   "legs": [
+    "x03"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -42.0,
+    15.0
+   ],
+   "yaw_deg": 90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     15.0
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 55,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the yellow building near the beach.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-x03-055"
+  },
+  {
+   "id": "x03-060",
+   "legs": [
+    "x03"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -42.0,
+    10.0
+   ],
+   "yaw_deg": 90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     10.0
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 60,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the yellow building near the beach.",
+   "ground_z_m": 0.0,
+   "split": "validation",
+   "scenario": "town10hd-ep-x03-060"
+  },
+  {
+   "id": "x03-065",
+   "legs": [
+    "x03"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -42.0,
+    5.0
+   ],
+   "yaw_deg": 90.0,
+   "height_m": 45.0,
+   "points": [
+    [
+     -42.0,
+     5.0
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 65,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the yellow building near the beach.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-x03-065"
+  },
+  {
+   "id": "x04-035",
+   "legs": [
+    "x04"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -59.57,
+    -38.27
+   ],
+   "yaw_deg": 59.859,
+   "height_m": 45.0,
+   "points": [
+    [
+     -59.57,
+     -38.27
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 35,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the grey building with four towers.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-x04-035"
+  },
+  {
+   "id": "x04-040",
+   "legs": [
+    "x04"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -62.09,
+    -42.59
+   ],
+   "yaw_deg": 59.859,
+   "height_m": 45.0,
+   "points": [
+    [
+     -62.09,
+     -42.59
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 40,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the grey building with four towers.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-x04-040"
+  },
+  {
+   "id": "x04-065",
+   "legs": [
+    "x04"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -74.64,
+    -64.21
+   ],
+   "yaw_deg": 59.859,
+   "height_m": 45.0,
+   "points": [
+    [
+     -74.64,
+     -64.21
+    ],
+    [
+     -42,
+     -8
+    ]
+   ],
+   "length_m": 65,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the grey building with four towers.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-x04-065"
+  },
+  {
+   "id": "x04x03-020",
+   "legs": [
+    "x04",
+    "x03"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -52.04,
+    -25.3
+   ],
+   "yaw_deg": 59.859,
+   "height_m": 45.0,
+   "points": [
+    [
+     -52.04,
+     -25.3
+    ],
+    [
+     -42,
+     -8
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 98.0,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the grey building with four towers, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-x04x03-020"
+  },
+  {
+   "id": "x04x03-025",
+   "legs": [
+    "x04",
+    "x03"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -54.55,
+    -29.62
+   ],
+   "yaw_deg": 59.859,
+   "height_m": 45.0,
+   "points": [
+    [
+     -54.55,
+     -29.62
+    ],
+    [
+     -42,
+     -8
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 103.0,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the grey building with four towers, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-x04x03-025"
+  },
+  {
+   "id": "x04x03-030",
+   "legs": [
+    "x04",
+    "x03"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -57.06,
+    -33.94
+   ],
+   "yaw_deg": 59.859,
+   "height_m": 45.0,
+   "points": [
+    [
+     -57.06,
+     -33.94
+    ],
+    [
+     -42,
+     -8
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 108.0,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the grey building with four towers, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.152,
+   "split": "validation",
+   "scenario": "town10hd-ep-x04x03-030"
+  },
+  {
+   "id": "x04x03-035",
+   "legs": [
+    "x04",
+    "x03"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -59.57,
+    -38.27
+   ],
+   "yaw_deg": 59.859,
+   "height_m": 45.0,
+   "points": [
+    [
+     -59.57,
+     -38.27
+    ],
+    [
+     -42,
+     -8
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 113.0,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the grey building with four towers, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-x04x03-035"
+  },
+  {
+   "id": "x04x03-040",
+   "legs": [
+    "x04",
+    "x03"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -62.09,
+    -42.59
+   ],
+   "yaw_deg": 59.859,
+   "height_m": 45.0,
+   "points": [
+    [
+     -62.09,
+     -42.59
+    ],
+    [
+     -42,
+     -8
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 118.0,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the grey building with four towers, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.152,
+   "split": "validation",
+   "scenario": "town10hd-ep-x04x03-040"
+  },
+  {
+   "id": "x04x03-065",
+   "legs": [
+    "x04",
+    "x03"
+   ],
+   "grid": "test",
+   "start_xy": [
+    -74.64,
+    -64.21
+   ],
+   "yaw_deg": 59.859,
+   "height_m": 45.0,
+   "points": [
+    [
+     -74.64,
+     -64.21
+    ],
+    [
+     -42,
+     -8
+    ],
+    [
+     -42,
+     70
+    ]
+   ],
+   "length_m": 143.0,
+   "groups": {
+    "legs": "2",
+    "turn": "slight",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the grey building with four towers, then slightly turn right and go straight to the yellow building near the beach.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-x04x03-065"
+  },
+  {
+   "id": "x05-070",
+   "legs": [
+    "x05"
+   ],
+   "grid": "train",
+   "start_xy": [
+    46.08,
+    120.53
+   ],
+   "yaw_deg": -17.057,
+   "height_m": 45.0,
+   "points": [
+    [
+     46.08,
+     120.53
+    ],
+    [
+     113,
+     100
+    ]
+   ],
+   "length_m": 70,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the building with a red billboard on its roof.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-x05-070"
+  },
+  {
+   "id": "x06-080",
+   "legs": [
+    "x06"
+   ],
+   "grid": "train",
+   "start_xy": [
+    -46.74,
+    91.61
+   ],
+   "yaw_deg": 26.259,
+   "height_m": 45.0,
+   "points": [
+    [
+     -46.74,
+     91.61
+    ],
+    [
+     25,
+     127
+    ]
+   ],
+   "length_m": 80,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the covered pedestrian bridge.",
+   "ground_z_m": 0.0,
+   "split": "validation",
+   "scenario": "town10hd-ep-x06-080"
+  },
+  {
+   "id": "x07-045",
+   "legs": [
+    "x07"
+   ],
+   "grid": "test",
+   "start_xy": [
+    106.92,
+    57.11
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     106.92,
+     57.11
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 45,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the white classical building with columns.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-x07-045"
+  },
+  {
+   "id": "x07-050",
+   "legs": [
+    "x07"
+   ],
+   "grid": "train",
+   "start_xy": [
+    107.91,
+    62.01
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     107.91,
+     62.01
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 50,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the white classical building with columns.",
+   "ground_z_m": -0.0,
+   "split": "validation",
+   "scenario": "town10hd-ep-x07-050"
+  },
+  {
+   "id": "x07-055",
+   "legs": [
+    "x07"
+   ],
+   "grid": "test",
+   "start_xy": [
+    108.9,
+    66.91
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     108.9,
+     66.91
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 55,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the white classical building with columns.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-x07-055"
+  },
+  {
+   "id": "x07-060",
+   "legs": [
+    "x07"
+   ],
+   "grid": "train",
+   "start_xy": [
+    109.89,
+    71.81
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     109.89,
+     71.81
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 60,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the white classical building with columns.",
+   "ground_z_m": -0.0,
+   "split": "validation",
+   "scenario": "town10hd-ep-x07-060"
+  },
+  {
+   "id": "x07-065",
+   "legs": [
+    "x07"
+   ],
+   "grid": "test",
+   "start_xy": [
+    110.89,
+    76.71
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     110.89,
+     76.71
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 65,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the white classical building with columns.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-x07-065"
+  },
+  {
+   "id": "x07-080",
+   "legs": [
+    "x07"
+   ],
+   "grid": "train",
+   "start_xy": [
+    113.86,
+    91.41
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     113.86,
+     91.41
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 80,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the white classical building with columns.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-x07-080"
+  },
+  {
+   "id": "x07-085",
+   "legs": [
+    "x07"
+   ],
+   "grid": "test",
+   "start_xy": [
+    114.85,
+    96.31
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     114.85,
+     96.31
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 85,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the white classical building with columns.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-x07-085"
+  },
+  {
+   "id": "x07-090",
+   "legs": [
+    "x07"
+   ],
+   "grid": "train",
+   "start_xy": [
+    115.84,
+    101.21
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     115.84,
+     101.21
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 90,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the white classical building with columns.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-x07-090"
+  },
+  {
+   "id": "x07e2-020",
+   "legs": [
+    "x07",
+    "e2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    101.96,
+    32.6
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     101.96,
+     32.6
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 61.437,
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the white classical building with columns, then continue straight to the round building.",
+   "ground_z_m": 0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-x07e2-020"
+  },
+  {
+   "id": "x07e2-025",
+   "legs": [
+    "x07",
+    "e2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    102.96,
+    37.5
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     102.96,
+     37.5
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 66.437,
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the white classical building with columns, then continue straight to the round building.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-x07e2-025"
+  },
+  {
+   "id": "x07e2-045",
+   "legs": [
+    "x07",
+    "e2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    106.92,
+    57.11
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     106.92,
+     57.11
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 86.437,
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the white classical building with columns, then continue straight to the round building.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-x07e2-045"
+  },
+  {
+   "id": "x07e2-050",
+   "legs": [
+    "x07",
+    "e2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    107.91,
+    62.01
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     107.91,
+     62.01
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 91.437,
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the white classical building with columns, then continue straight to the round building.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-x07e2-050"
+  },
+  {
+   "id": "x07e2-055",
+   "legs": [
+    "x07",
+    "e2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    108.9,
+    66.91
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     108.9,
+     66.91
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 96.437,
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the white classical building with columns, then continue straight to the round building.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-x07e2-055"
+  },
+  {
+   "id": "x07e2-060",
+   "legs": [
+    "x07",
+    "e2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    109.89,
+    71.81
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     109.89,
+     71.81
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 101.437,
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the white classical building with columns, then continue straight to the round building.",
+   "ground_z_m": -0.0,
+   "split": "train",
+   "scenario": "town10hd-ep-x07e2-060"
+  },
+  {
+   "id": "x07e2-065",
+   "legs": [
+    "x07",
+    "e2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    110.89,
+    76.71
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     110.89,
+     76.71
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 106.437,
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the white classical building with columns, then continue straight to the round building.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-x07e2-065"
+  },
+  {
+   "id": "x07e2-075",
+   "legs": [
+    "x07",
+    "e2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    112.87,
+    86.51
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     112.87,
+     86.51
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 116.437,
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Fly straight to the white classical building with columns, then continue straight to the round building.",
+   "ground_z_m": 0.0,
+   "split": "test",
+   "scenario": "town10hd-ep-x07e2-075"
+  },
+  {
+   "id": "x07e2-080",
+   "legs": [
+    "x07",
+    "e2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    113.86,
+    91.41
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     113.86,
+     91.41
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 121.437,
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the white classical building with columns, then continue straight to the round building.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-x07e2-080"
+  },
+  {
+   "id": "x07e2-085",
+   "legs": [
+    "x07",
+    "e2"
+   ],
+   "grid": "test",
+   "start_xy": [
+    114.85,
+    96.31
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     114.85,
+     96.31
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 126.437,
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the white classical building with columns, then continue straight to the round building.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-x07e2-085"
+  },
+  {
+   "id": "x07e2-090",
+   "legs": [
+    "x07",
+    "e2"
+   ],
+   "grid": "train",
+   "start_xy": [
+    115.84,
+    101.21
+   ],
+   "yaw_deg": -101.434,
+   "height_m": 45.0,
+   "points": [
+    [
+     115.84,
+     101.21
+    ],
+    [
+     98,
+     13
+    ],
+    [
+     92,
+     -28
+    ]
+   ],
+   "length_m": 131.437,
+   "groups": {
+    "legs": "2",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the white classical building with columns, then continue straight to the round building.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-x07e2-090"
+  },
+  {
+   "id": "x08-030",
+   "legs": [
+    "x08"
+   ],
+   "grid": "train",
+   "start_xy": [
+    87.07,
+    109.95
+   ],
+   "yaw_deg": -15.362,
+   "height_m": 45.0,
+   "points": [
+    [
+     87.07,
+     109.95
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 30,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the building with a red billboard on its roof.",
+   "ground_z_m": 0.152,
+   "split": "train",
+   "scenario": "town10hd-ep-x08-030"
+  },
+  {
+   "id": "x08-035",
+   "legs": [
+    "x08"
+   ],
+   "grid": "test",
+   "start_xy": [
+    82.25,
+    111.27
+   ],
+   "yaw_deg": -15.362,
+   "height_m": 45.0,
+   "points": [
+    [
+     82.25,
+     111.27
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 35,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Move forward to the building with a red billboard on its roof.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-x08-035"
+  },
+  {
+   "id": "x08-060",
+   "legs": [
+    "x08"
+   ],
+   "grid": "train",
+   "start_xy": [
+    58.14,
+    117.89
+   ],
+   "yaw_deg": -15.362,
+   "height_m": 45.0,
+   "points": [
+    [
+     58.14,
+     117.89
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 60,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the building with a red billboard on its roof.",
+   "ground_z_m": 0.152,
+   "split": "validation",
+   "scenario": "town10hd-ep-x08-060"
+  },
+  {
+   "id": "x08-065",
+   "legs": [
+    "x08"
+   ],
+   "grid": "test",
+   "start_xy": [
+    53.32,
+    119.22
+   ],
+   "yaw_deg": -15.362,
+   "height_m": 45.0,
+   "points": [
+    [
+     53.32,
+     119.22
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 65,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the building with a red billboard on its roof.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-x08-065"
+  },
+  {
+   "id": "x08-070",
+   "legs": [
+    "x08"
+   ],
+   "grid": "train",
+   "start_xy": [
+    48.5,
+    120.54
+   ],
+   "yaw_deg": -15.362,
+   "height_m": 45.0,
+   "points": [
+    [
+     48.5,
+     120.54
+    ],
+    [
+     116,
+     102
+    ]
+   ],
+   "length_m": 70,
+   "groups": {
+    "legs": "1",
+    "turn": "none",
+    "novel": "no"
+   },
+   "instruction": "Proceed to the building with a red billboard on its roof.",
+   "ground_z_m": 0.152,
+   "split": "validation",
+   "scenario": "town10hd-ep-x08-070"
+  },
+  {
+   "id": "x08x07-035",
+   "legs": [
+    "x08",
+    "x07"
+   ],
+   "grid": "test",
+   "start_xy": [
+    82.25,
+    111.27
+   ],
+   "yaw_deg": -15.362,
+   "height_m": 45.0,
+   "points": [
+    [
+     82.25,
+     111.27
+    ],
+    [
+     116,
+     102
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 125.802,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   },
+   "instruction": "Proceed to the building with a red billboard on its roof, then turn left and go straight to the white classical building with columns.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-x08x07-035"
+  },
+  {
+   "id": "x08x07-065",
+   "legs": [
+    "x08",
+    "x07"
+   ],
+   "grid": "test",
+   "start_xy": [
+    53.32,
+    119.22
+   ],
+   "yaw_deg": -15.362,
+   "height_m": 45.0,
+   "points": [
+    [
+     53.32,
+     119.22
+    ],
+    [
+     116,
+     102
+    ],
+    [
+     98,
+     13
+    ]
+   ],
+   "length_m": 155.802,
+   "groups": {
+    "legs": "2",
+    "turn": "corner",
+    "novel": "yes"
+   },
+   "instruction": "Proceed to the building with a red billboard on its roof, then turn left and go straight to the white classical building with columns.",
+   "ground_z_m": 0.152,
+   "split": "test",
+   "scenario": "town10hd-ep-x08x07-065"
+  }
+ ]
+}
